@@ -15,3 +15,5 @@ Under the Penetration Testing Methodology, Information Gathering is the first of
 
 Passive Information Gathering was focused on OSINT, while Active Information Gathering will be focused on Network Mapping, Host Discovery, Port Scanning, and Service & OS Detection.
 
+The definition of Active Information Gathering is where the tester actively interacts with the target system or network to collect data and identify potential vulnerabilities.
+
