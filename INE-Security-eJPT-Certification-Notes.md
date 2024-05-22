@@ -1,5 +1,5 @@
 ## Section 1: Assessment Methodologies
-### [Information Gathering](https://github.com/MicahKezar/MicahKezar/wiki/Information-Gathering)
+### [[Information Gathering]]
 ### [[Footprinting & Scanning]]
 ### [[Enumeration]]
 ### [[Vulnerability Assessment]]
