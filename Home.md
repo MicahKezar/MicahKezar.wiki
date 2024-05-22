@@ -1,2 +1,3 @@
 <div align="center"><h1>💡 Welcome to the Wiki!</div></h1>
-This is where I will store all of my notes for Certifications.
+This is a comprehensive and organized space where I will be storing all of my notes, study materials, and valuable resources gained from pursuing various professional certifications. 
+
