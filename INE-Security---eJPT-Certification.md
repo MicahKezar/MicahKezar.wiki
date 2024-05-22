@@ -1,8 +1,8 @@
 ## Section 1: Assessment Methodologies
-### Information Gathering
-### Footprinting & Scanning
-### Enumeration
-### Vulnerability Assessment
+### [[Information Gathering]]
+### [[Footprinting & Scanning]]
+### [[Enumeration]]
+### [[Vulnerability Assessment]]
 
 ## Section 2: Host & Networking Auditing
 
