@@ -1,0 +1,2 @@
+# Welcome to the INE Security eJPT Certification Notes repository!
+Join me on this journey to achieving the eJPT certification. This page is aimed at being a valuable resource for containing detailed notes covering all topics discussed.
