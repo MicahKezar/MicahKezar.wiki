@@ -1,2 +1,11 @@
-# Welcome to the INE Security eJPT Certification Notes repository!
-Join me on this journey to achieving the eJPT certification. This page is aimed at being a valuable resource for containing detailed notes covering all topics discussed.
+## Section 1: Assessment Methodologies
+### Information Gathering
+### Footprinting & Scanning
+### Enumeration
+### Vulnerability Assessment
+
+## Section 2: Host & Networking Auditing
+
+## Section 3: Host & Network Penetration Testing
+
+## Section 4: Web Application Penetration Testing
