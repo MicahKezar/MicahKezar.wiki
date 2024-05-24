@@ -17,7 +17,7 @@ The header has a protocol-specific structure. This makes sure that the receiving
 
 ### The OSI Model
 
-A framework that standardizes the functions of a telecommunication or computing system into seven "layers."
+A framework that standardizes the functions of a telecommunication or computing system into seven "layers" as seen below:
 
 ![image](https://github.com/MicahKezar/MicahKezar/assets/71364527/c3555811-4a20-406a-a505-24fb3e57df4c)
 
