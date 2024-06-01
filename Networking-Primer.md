@@ -86,6 +86,18 @@ TCP also guarantees the reliability and ordered delivery of data with acknowledg
 
 Now that this three way handshake is complete, the devices can exchange data in both directions.
 
+To terminate the connection, it goes SYN, ACK, FIN (or end.) FIN Is the termination request to end the connection.
+
 TCP ensures the data is delivered in the correct order. If the data arrives out of order, TCP reorders them before passing them to the next layer application.
 
+The TCP Port Range is 1024-49151. Some well known services like RDP is 3389, MySQL is 3306, 27017 is MongoDB, etc.
+
 ### UDP (User Datagram Protocol): Connectionless protocol that is faster but doesn't guarantee the reliability and order of the data.
+
+UDP Does not establish a connection before sending data and does not provide the same level of reliability and ordering guarantees. Instead, it focuses on efficiency. Each UDP Packet is treated independently, and there is no persistent state between the sender and receiver.
+
+UDP compared to TCP is unreliable. It doesn't provide reliable delivery of data, nor does it guarantee that packets will be delivered, and there is no mechanism for retransmission of lost packets. This however makes UDP much faster. 
+
+UDP is often used for Real-Time Applications where low latency is crucial. Examples are DNS, DHCP, SNMP, and VoIP / SIP. UDP is also used for Audio and Video streaming, and Gaming. 
+
+ 
