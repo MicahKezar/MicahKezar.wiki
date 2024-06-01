@@ -62,3 +62,6 @@ Dividing a large IP network into smaller sub-networks. Improves the efficiency a
 * Protocol (8 bits): Identifies the higher-layer protocol that will receive the packet after IP processing. Common values include 6 for TCP, 17 for UDP, and 1 for ICMP.
 * Source IP Address (32 bits)
 * Destination IP Address (32 bits)
+
+![image](https://github.com/MicahKezar/MicahKezar/assets/71364527/dbe01499-105f-465b-9bfe-743afc677bfe)
+
