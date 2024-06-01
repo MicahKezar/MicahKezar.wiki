@@ -58,3 +58,7 @@ Dividing a large IP network into smaller sub-networks. Improves the efficiency a
 * Total Length (16 bits): Represents the total size of the IP packet, including both the header and payload. Max size is 65,535 bytes. If it's bigger than that, the packet will be fragmented.
 * Identification (16 bits): Used for reassembling fragmented packets. Each fragment of a packet is assigned the same identification value.
 * Flags (3 bits): Includes three flags related to how the packet will be fragmented. Reserved (bit 0) is the reserved bit. Don't Fragment (DF, bit 1) if set to 1, indicates the packet should not be fragmented. More Fragments (MF, bit 2) if set to 1, indicates that more fragments follow in a fragmented packet.
+* Time-to-Live (TTL, 8 bits): Represents the maximum number of hops a packet can traverse before being discarded. It is decremented by 1 each hop.
+* Protocol (8 bits): Identifies the higher-layer protocol that will receive the packet after IP processing. Common values include 6 for TCP, 17 for UDP, and 1 for ICMP.
+* Source IP Address (32 bits)
+* Destination IP Address (32 bits)
