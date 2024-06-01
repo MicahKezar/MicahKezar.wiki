@@ -21,7 +21,7 @@ A framework that standardizes the functions of a telecommunication or computing 
 
 ![image](https://github.com/MicahKezar/MicahKezar/assets/71364527/c3555811-4a20-406a-a505-24fb3e57df4c)
 
-### Network Layer
+## Network Layer
 The Network Layer (Layer 3) is responsible for logical addressing, routing, and forwarding data packets between devices across different networks. 
 
 The goal of the network layer is to determine the optimal path for data to travel from the source to the destination. 
@@ -65,4 +65,4 @@ Dividing a large IP network into smaller sub-networks. Improves the efficiency a
 
 ![image](https://github.com/MicahKezar/MicahKezar/assets/71364527/a492f6b9-4bdb-4dde-8bf8-2d5f2b59f66a)
 
-
+## Transport Layer
