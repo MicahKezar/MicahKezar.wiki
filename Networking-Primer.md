@@ -63,5 +63,6 @@ Dividing a large IP network into smaller sub-networks. Improves the efficiency a
 * Source IP Address (32 bits)
 * Destination IP Address (32 bits)
 
-![image](https://github.com/MicahKezar/MicahKezar/assets/71364527/dbe01499-105f-465b-9bfe-743afc677bfe)
+![image](https://github.com/MicahKezar/MicahKezar/assets/71364527/a492f6b9-4bdb-4dde-8bf8-2d5f2b59f66a)
+
 
