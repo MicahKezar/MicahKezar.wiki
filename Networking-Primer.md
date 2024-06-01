@@ -21,3 +21,40 @@ A framework that standardizes the functions of a telecommunication or computing 
 
 ![image](https://github.com/MicahKezar/MicahKezar/assets/71364527/c3555811-4a20-406a-a505-24fb3e57df4c)
 
+### Network Layer
+The Network Layer (Layer 3) is responsible for logical addressing, routing, and forwarding data packets between devices across different networks. 
+
+The goal of the network layer is to determine the optimal path for data to travel from the source to the destination. 
+
+### Network Layer Protocols
+* IPv4 (Internet Protocol v4): 32-bit addresses. Sses four sets of octets (x.x.x.x) 1-255.
+* IPv6 (Internet Protocol v6): 128-bit addresses Uses Hex Notation.
+* ICMP (Internet Control Message Protocol): Used for error reporting and diagnostics, such as ping, traceroute, etc.
+* DHCP (Dynamic Host Configuration Protocol): Often used alongside IP to automatically assign IP addresses to newly connected devices on a network. 
+
+Each packet consists of a header and a payload. The header contains important information, including the source and destination IP addresses, the version number, TTL, and the protocol type.
+
+Larger IP packets can also fragment themselves into smaller fragments when going across networks with varying MTU (Maximum Transmission Unit) sizes.
+
+### IP Addressing Types
+Unicast (one-to-one communication).
+Broadcast (one-to-all communication within a subnet).
+Multicast (one-to-many communication to a selected group of devices).
+
+### Subnetting
+Dividing a large IP network into smaller sub-networks. Improves the efficiency and security of a network. Many different notations for separating host and network portions. /24 is most commonly used for home networks (255.255.255.0).
+
+### IP Header Format
+* IP Source Address
+* IP Destination Address
+* Time-to-Live (TTL): 8-bit value indicating the remaining life of the packet.
+* Type-of-Service (ToS): 8-bit value used to determine the priority of each packet.
+* Protocol: 8-bit value indicating the payload type the packet is carrying.
+
+### IP Header Fields
+* Version (4 bits): Indicates the version of the IP protocol being used. For IPv4, the value is 4.
+* Header Length (4 bits): Specifies the length of the IPv4 header in 32-bit words. Minimum value is 5, indicating a 20-byte header, and the maximum is 15, indicating a 60-byte header.
+* Type of Service (8 bits): Specifies the quality of service. Includes fields such as DSCP (Differentiated Services Code Point) and Explicit Congestion Notification (ECN) to manage packet priority and congestion control. 
+* Total Length (16 bits): Represents the total size of the IP packet, including both the header and payload. Max size is 65,535 bytes. If it's bigger than that, the packet will be fragmented.
+* Identification (16 bits): Used for reassembling fragmented packets. Each fragment of a packet is assigned the same identification value.
+* Flags (3 bits): Includes three flags related to how the packet will be fragmented. Reserved (bit 0) is the reserved bit. Don't Fragment (DF, bit 1) if set to 1, indicates the packet should not be fragmented. More Fragments (MF, bit 2) if set to 1, indicates that more fragments follow in a fragmented packet.
