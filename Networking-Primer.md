@@ -66,3 +66,26 @@ Dividing a large IP network into smaller sub-networks. Improves the efficiency a
 ![image](https://github.com/MicahKezar/MicahKezar/assets/71364527/a492f6b9-4bdb-4dde-8bf8-2d5f2b59f66a)
 
 ## Transport Layer
+Layer 4, plays a crucial role in facilitating communication between two devices across a network.
+
+Layer 4 ensures reliable end-to-end communication. It handles tasks such as error detection, flow control, and segmentation of data into smaller units.
+
+The Transport Layer is responsible for providing end-to-end communication between two devices, ensuring reliable and ordered delivery of data.
+
+### Transport Layer Protocols
+### TCP (Transmission Control Protocol)
+* Connection-oriented protocol to deliver reliable and ordered data.
+* Ensures the data sent from one application on a device is received accurately and in the correct order by another application on a different device.
+
+TCP Establishes a connection between the sender and receiver before any data is exchanged. 
+
+TCP also guarantees the reliability and ordered delivery of data with acknowledgements (SYN, SYN/ACK, ACK).
+* SYN (Synchronize): is the first part of the handshake. The client sends a TCP segment with the SYN flag. The message indicates that the client wants to establish a connection, which also includes an ISN (initial sequence number).
+* SYN/ACK (Synchronize-Acknowledge): Once the server gets the SYN segment, the server responds with a TCP segment that has both the SYN and ACK flags. The ACK number is set to one more than the ISN received in the clients SYN segment. The server also generates its own ISN.
+* ACK (Acknowledge): Lastly, the client acknowledges the server's response by sending a TCP segment with the ACK flag. The acknowledgement number is set one more than the server's ISN. 
+
+Now that this three way handshake is complete, the devices can exchange data in both directions.
+
+TCP ensures the data is delivered in the correct order. If the data arrives out of order, TCP reorders them before passing them to the next layer application.
+
+### UDP (User Datagram Protocol): Connectionless protocol that is faster but doesn't guarantee the reliability and order of the data.
