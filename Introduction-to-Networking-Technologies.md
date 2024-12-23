@@ -22,6 +22,7 @@ A NIC is a Network Interface Card. RJ45 is used for pretty much everything, RJ11
 ## Wi-Fi & DNA Center
 DNA = Digital Network Architecture
 Cisco DNA Center is a centralized management dashboard for complete control of a network
+Allows for central automation and analytics
 
 
 
