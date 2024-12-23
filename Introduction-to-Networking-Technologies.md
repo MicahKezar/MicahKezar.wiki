@@ -20,7 +20,7 @@ Servers are significantly more powerful than a client PC. It can handle more req
 A NIC is a Network Interface Card. RJ45 is used for pretty much everything, RJ11 is used for phones.
 
 ## Wi-Fi & DNA Center
-DNA = Digital Network Architecturee
+DNA = Digital Network Architecture
 Cisco DNA Center is a centralized management dashboard for complete control of a network
 
 
