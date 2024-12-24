@@ -24,5 +24,19 @@ DNA = Digital Network Architecture
 Cisco DNA Center is a centralized management dashboard for complete control of a network
 Allows for central automation and analytics
 
+# Network Architectures
+Networks can be designed in many different ways. Every place may need different hardware, and you can choose how it's all interconnected. All of these things will determine what kind of network architecture you will use. It will dictate things such as:
+* Physical Devices and Cabling needed
+* Path of data traffic
+* Redundancy
+
+## 2-Tier & 3-Tier Architectures
+* Enterprise/Campus LAN Networks are typically 2 or 3 tier. 
+
+### 3-Tier
+Lowest tier is the access layer. These are the network devices that give all the hosts physical connectivity to the network. Whatever my device touches first is in the access layer. Such as a network based switch, or a wireless accesspoint. It might also implement authentication to make sure certain devices cannot connect.
+
+The next layer is the Distribution Layer. It is composed of Routers or Switches that can do routing. The access layer might not know how to get data from one segment of the network to another, so it uses the distribution layer to route traffic to the proper routes. It is in charge of routing, and to some degree, security. 
+
 
 
