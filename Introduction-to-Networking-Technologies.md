@@ -38,5 +38,6 @@ Lowest tier is the access layer. These are the network devices that give all the
 
 The next layer is the Distribution Layer. It is composed of Routers or Switches that can do routing. The access layer might not know how to get data from one segment of the network to another, so it uses the distribution layer to route traffic to the proper routes. It is in charge of routing, and to some degree, security. 
 
+The last layer is the Core Layer. It's a super fast layer that is just meant to get data from major sections of the network to other major sections. For example, if you have two separate buildings with their own Access and Distribution devices, but if you need to send across buildings, the core will do super fast switching to send data across the core layer. If anything, the bottleneck would happen at the Distribution layer, because they're worried about the inspection of the packets. The core layer just sends information out. 
 
 
