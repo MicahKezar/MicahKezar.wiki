@@ -53,8 +53,8 @@ Several transport methods:
 * Broadcast WAN (Fiber Ring)
 * NBMA (Non-broadcast multiple access)
 
-## Power Over Ethernet
-### PSE & PD
+# Power Over Ethernet
+## PSE & PD
 Standards-based PoE relies on the IEEE 802.3af, 802.3at, and 802.3bt standards
 PoE devices categorized as:
 * PSE - Power Sourcing Equipment
