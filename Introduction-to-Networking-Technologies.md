@@ -41,7 +41,7 @@ The next layer is the Distribution Layer. It is composed of Routers or Switches 
 The last layer is the Core Layer. It's a super fast layer that is just meant to get data from major sections of the network to other major sections. For example, if you have two separate buildings with their own Access and Distribution devices, but if you need to send across buildings, the core will do super fast switching to send data across the core layer. If anything, the bottleneck would happen at the Distribution layer, because they're worried about the inspection of the packets. The core layer just sends information out. 
 
 ### Spine-Leaf Architectures
-*Data Center Networks are typically designed as Spine-Leaf architecture
+* Data Center Networks are typically designed as Spine-Leaf architecture
 * Interconnections between switches can be L2 or L3.
 Switches in the spine-leaf architecture are super expensive with built in redundancy. 
 "The Fabric" is the mesh of connected switches between the spine and leaf.
@@ -62,6 +62,9 @@ PoE devices categorized as:
 PSE's are typically network switches or power injectors.
 
 IEEE 802.3af - Type 1: 15.4W
+
 IEEE 802.3at / PoE+ - Type 2: 30.8W
+
 802.3bt / Cisco UPoE - Type 3: 60W
+
 IEEE 802.3bt / UPoE+ - Type 4: 90-95W
