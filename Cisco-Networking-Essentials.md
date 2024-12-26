@@ -33,3 +33,9 @@ Cisco Interfaces (sometimes called "ports") can be located in several places:
 * WAN Interface Cards (HWICS)
 * Port Adapters (PAs)
 * Voice WAN Interface Cards (VWICs)
+
+### Common Interfaces
+* RJ-45 (Don't assume the type of protocol running across that cable based off the jack itself)
+* GBIC (Gigabit Interface Converter)
+* SFP (Small Form Factor Pluggable)
+* RPS Interface (For Switch Stacks so the switches can be managed as one unit)
