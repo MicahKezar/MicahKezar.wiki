@@ -18,3 +18,10 @@ To apply basic networking concepts
 And to Utilize terminal emulators and network interfaces
 
 ## Prerequisites: None
+
+# Equipment & Hardware
+## Identifying Interfaces on Cisco Devices
+An interface is a connector that provides either power, or signaling to a device.
+Interfaces on Cisco Routers and Switches can also provide power or signaling.
+The signaling that we're concerned with doesn't typically carry audio or video, but data.
+LAN interfaces don't need to give that much power. WAN interfaces have to carry a lot more energy (or light.)
