@@ -1,6 +1,8 @@
 <details>
 <summary><h1><a href="#">Section 1: Networking Fundamentals</a></h1></summary>
 
+---
+
 ## [Introduction to Networking Technologies](Introduction-to-Networking-Technologies)
 ## [Cisco Networking Essentials](Cisco-Networking-Essentials)
 ## [What is Ethernet?](What-is-Ethernet)
@@ -8,8 +10,6 @@
 ## [IPv4 Addressing & Subnetting](IPv4-Addressing-Subnetting)
 
 </details>
-
----
 
 # Section 2: Wired Network Access Technologies
 ## [[WIP]]
