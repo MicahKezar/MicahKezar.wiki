@@ -53,4 +53,15 @@ Several transport methods:
 * Broadcast WAN (Fiber Ring)
 * NBMA (Non-broadcast multiple access)
 
+## Power Over Ethernet
+### PSE & PD
+Standards-based PoE relies on the IEEE 802.3af, 802.3at, and 802.3bt standards
+PoE devices categorized as:
+* PSE - Power Sourcing Equipment
+* PD - Powered Devices
+PSE's are typically network switches or power injectors.
 
+IEEE 802.3af - Type 1: 15.4W
+IEEE 802.3at / PoE+ - Type 2: 30.8W
+802.3bt / Cisco UPoE - Type 3: 60W
+IEEE 802.3bt / UPoE+ - Type 4: 90-95W
