@@ -1,5 +1,10 @@
 # Section 1: Networking Fundamentals
 ## [[Introduction to Networking Technologies]]
+<details>
+<summary>How do I dropdown?</summary>
+<br>
+This is how you dropdown.
+</details>
 ## [[Cisco Networking Essentials]]
 ## [[What is Ethernet?]]
 ## [[Intro to IPv4, TCP & UDP]]
