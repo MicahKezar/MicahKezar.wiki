@@ -9,7 +9,7 @@
 
 </details>
 
-***
+---
 
 # Section 2: Wired Network Access Technologies
 ## [[WIP]]
