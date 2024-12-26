@@ -68,3 +68,16 @@ IEEE 802.3at / PoE+ - Type 2: 30.8W
 802.3bt / Cisco UPoE - Type 3: 60W
 
 IEEE 802.3bt / UPoE+ - Type 4: 90-95W
+
+## PoE Detection & Negotiation
+PoE uses a detection technique to determine if:
+* PSE is connected to a PD or not
+* How much power the PD requires
+
+General summary of initial steps
+* PSE outputs a small amount of power to detect if there is any resistance
+* PDs have a special resistor in the NIC that will respond, and limit this incoming voltage and reflect back a certain amount to PSE.
+* PSE now knows it's connected to a PD and depending on the voltage it gets back, performs this step a few more times to detect the type and classification of PD. 
+
+## Monitoring PoE On Cisco Devices
+``` show cdp neighbor detail```
