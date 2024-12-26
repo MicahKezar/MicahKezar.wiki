@@ -10,6 +10,7 @@
 </details>
 
 ---
+
 <details>
 <summary><h2><a href="#">Section 2: Wired Network Access Technologies</a></h2></summary>
 
@@ -18,6 +19,7 @@
 </details>
 
 ---
+
 <details>
 <summary><h2><a href="#">Section 3: Wireless Network Access Technologies</a></h2></summary>
 
