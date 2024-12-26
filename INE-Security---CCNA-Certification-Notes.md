@@ -2,7 +2,6 @@
 ## [[Introduction to Networking Technologies]]
 
 <details>
-<summary>How do I dropdown?</summary>
 <br>
 This is how you dropdown.
 </details>
