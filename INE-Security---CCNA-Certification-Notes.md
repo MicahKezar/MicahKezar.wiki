@@ -1,6 +1,5 @@
 # Section 1: Networking Fundamentals
 ## [[Introduction to Networking Technologies]]
-
 <details>
 <summary></summary>
 <br>
