@@ -8,7 +8,8 @@
 ## [IPv4 Addressing & Subnetting](IPv4-Addressing-Subnetting)
 
 </details>
----
+
+___
 
 # Section 2: Wired Network Access Technologies
 ## [[WIP]]
