@@ -57,3 +57,14 @@ Other Specialized Interfaces (Voice)
 Other Specialized Interfaces (Coaxial)
 * Cisco 7300 6-Port Clear Channel T3 Line Card
 * 1-Port ATM Enhanced DS3 Port Adapter PA-A3-T3
+
+## Identify Cabling
+There are two main types of cabling. Copper, and Fiber.
+The shape of the port will give you a clue to whether or not it will be copper or fiber. RJ-45, Serial, and Coax are all copper. GBIC and SFP are Fiber.
+
+### Straight-Through Cable
+Used for connecting devices together that are on different layers of the OSI model. For example, connect a PC directly to a Switch. A Switch is on Layer 2, and the PC is on Layer 3.
+
+### Crossover Cable
+Used for connecting devices at the same Layer together. 
+ 
