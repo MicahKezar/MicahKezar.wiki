@@ -68,3 +68,13 @@ Used for connecting devices together that are on different layers of the OSI mod
 ### Crossover Cable
 Used for connecting devices at the same Layer together. 
  
+## Hardware Memory
+
+ROM = Read-Only Memory
+The ROM has things like your Boodloader, POST, and sometimes the full IOS image. 
+
+DRAM = Dynamic Random Access Memory
+It only contains its memory when the device is on. Once it's off, the memory is erased. 
+It can also be Primary Memory, or Shared Memory. 
+
+DRAM is used for Routing, ARP, and MAC tables. Your Running-Config is also in the DRAM. 
