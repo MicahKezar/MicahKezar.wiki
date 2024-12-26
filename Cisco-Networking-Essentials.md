@@ -39,3 +39,21 @@ Cisco Interfaces (sometimes called "ports") can be located in several places:
 * GBIC (Gigabit Interface Converter)
 * SFP (Small Form Factor Pluggable)
 * RPS Interface (For Switch Stacks so the switches can be managed as one unit)
+
+### Why do we need Serial Interfaces?
+Historically, Ethernet capped out at a max distance of 100m. What if you wanted a single line that was longer? You would need something other than ethernet. This is where WAN protocols came into play. Serial interface are used for WAN connectivity for when protocols other than Ethernet are needed. It's used for TDM (Time-Division Multiplexing).
+
+Time Division Multiplexing takes each user connected the cable and gives them all a dedicated chunk of time per user. This gives all users their own particular time slot so data can be fit. Serial cables were made for Time Division Multiplexing.
+
+The 3 most common Serial Interfaces are:
+* DB-60 5-in-1
+* 68-Pin Connector
+* Cisco Smart Serial
+
+Other Specialized Interfaces (Voice)
+* FXS Interface (connect to regular analogue phones)
+* FXO Interface (connect to PBX or key systems to provide off-premises connections to the public switched telephone network.)
+
+Other Specialized Interfaces (Coaxial)
+* Cisco 7300 6-Port Clear Channel T3 Line Card
+* 1-Port ATM Enhanced DS3 Port Adapter PA-A3-T3
