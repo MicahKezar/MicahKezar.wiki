@@ -17,7 +17,7 @@ To perform basic device configuration tasks with the Cisco CLI
 To apply basic networking concepts
 And to Utilize terminal emulators and network interfaces
 
-## Prerequisites:
+## Prerequisites
 None
 
 # Equipment & Hardware
