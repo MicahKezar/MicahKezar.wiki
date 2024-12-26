@@ -1,7 +1,7 @@
-# Section 1: Networking Fundamentals
+# Section 1
 
 <details>
-<summary>Topics</summary>
+<summary>Networking Fundamentals</summary>
 
 ## [Introduction to Networking Technologies](Introduction-to-Networking-Technologies)
 ## [Cisco Networking Essentials](Cisco-Networking-Essentials)
