@@ -10,7 +10,6 @@
 </details>
 
 ---
-
 <details>
 <summary><h2><a href="#">Section 2: Wired Network Access Technologies</a></h2></summary>
 
