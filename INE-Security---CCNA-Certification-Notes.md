@@ -1,7 +1,5 @@
-# Section 1
-
 <details>
-<summary><h1><a href="#">Networking Fundamentals</a></h1></summary>
+<summary><h1><a href="#">Section 1: Networking Fundamentals</a></h1></summary>
 
 ## [Introduction to Networking Technologies](Introduction-to-Networking-Technologies)
 ## [Cisco Networking Essentials](Cisco-Networking-Essentials)
