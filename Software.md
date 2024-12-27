@@ -31,6 +31,9 @@ The commands are also hierarchical. There's global mode, interface mode, and lin
 ```end``` does the same thing as ```exit``` in global configuration mode, except ```end``` brings you all the way back to the Privileged EXEC mode. 
 
 ## Copying Config Files
+We are going to go over the process of reverting back to a default configuration file, copying config files to your PC, and then copying config files from your PC.
+
+### Factory Resetting Router/Switch Config
 To bring a switch to a factory default state on a router, you can simply type ```write erase```, or ```wr erase```. This erases the NVRAM content.
 
 The preferred command for the CCNA is ```erase startup-config```.
@@ -41,8 +44,17 @@ On a switch, it's almost identical. However, you need to erase the ```vlan.dat``
 
 To delete it, you type ```delete flash:vlan.dat```. Be very careful with this command. Deleting ```flash:``` would be disastrous. Afterwards, you can reload the switch. Don't save the configuration. 
 
+### Saving New Config to Flash Memory
 If you ever want to convert a switch back to a default configuration, you can save the new running config to flash memory.
 
 To do this, type ```copy run flash:[insert name here]```. We can do ```copy run flash:default-config```
 
+### Replace Running Config With Newly Saved Config
 To revert back to this file, we can do ```config replace flash:default-config```. This will replace the running config with the default-config we made. 
+
+When you use config replace on a switch, it does not affect your VTP file. You aren't TRULY going back to a default configuration. 
+
+### Save Config to PC
+One easy way you can do this is by opening up a text editor. If you only want to copy a part of the config, you can highlight the ```show run``` output, copy, and paste it into notepad. 
+
+The command ```terminal length```, or ```term len```, sets the amount of lines the console will output before you get hit with the ```--More--``` marker.
