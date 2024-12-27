@@ -151,3 +151,7 @@ This will give you a list of all the protocols being used by the switch.
 ### Display Routing Protocol Neighbor Relationships
 There are several Routing Protocols that create neighbor relationships, like OSPF, EIGRP, ISIS, BGP, etc. To see these neighbors, you can use:  
 ```show ip [protocol] neighbor```.
+
+### Display Connected Cisco Devices
+This protocol is periodically being sent out across the network to detect all of the Cisco devices on the network. The command will only show devices directly connected to you also using the cdp protocol.  
+```show cdp neighbor```.
