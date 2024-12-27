@@ -154,4 +154,4 @@ There are several Routing Protocols that create neighbor relationships, like OSP
 
 ### Display Connected Cisco Devices
 This protocol is periodically being sent out across the network to detect all of the Cisco devices on the network. The command will only show devices directly connected to you also using the cdp protocol.  
-```show cdp neighbor```.
+```show cdp neighbor```, (or ```show cdp neighbor detail``` for more information.)
