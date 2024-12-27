@@ -115,15 +115,19 @@ Router(config)# End #
 ```
 
 ## Monitoring Interfaces
-There are several ways to monitor or view your interfaces. You can do: ```show ip interface brief```. This will show every Interface with its assigned (or unassigned) IP Address. It will also tell you if it was manually configured, and the status of the port. 
+There are several ways to monitor or view your interfaces. 
 
+### Display IP Addresses and Interface Status
+You can do: ```show ip interface brief```. This will show every Interface with its assigned (or unassigned) IP Address. It will also tell you if it was manually configured, and the status of the port. 
+
+### Display Layer 2 Interface Status
 To display the Layer 2 Status, you can do ```show interface [Fast/Gigabit]Ethernet x/x```. 
 
-On Multi-Layer Switches, you can see the switchport mode its set to. In this case, try:  
+### Display Switchport Operating Mode and Trunking Info
+On Multi-Layer Switches, you can see what the switchport mode is set to. In this case, try:  
 ```show interface GigabitEthernet 0/0 switchport```  
-You can see a bunch of Layer 2-related information, especially the Operational Mode. It can be Access, Trunk, etc.  
 
-However, if it says Switchport: Disabled, then that port has:
+However, if it says Switchport: Disabled, then that port has no switchport set up:
 ```
 !
 interface GigabitEthernet0/1
@@ -131,3 +135,7 @@ interface GigabitEthernet0/1
   ip address 1.1.1.1 255.255.255.0
 end
 ```
+This means that port is a Layer 3 Routed Interface, hence why it has an ip address and subnet mask. 
+
+### Display VLAN Trunks
+The command is as simple as typing ```show interface trunk```.
