@@ -113,3 +113,8 @@ Router(config)# One Line
 Router(config)# Another Line
 Router(config)# End #
 ```
+
+## Monitoring Interfaces
+There are several ways to monitor or view your interfaces. You can do: ```show ip interface brief```. This will show every Interface with its assigned (or unassigned) IP Address. It will also tell you if it was manually configured, and the status of the port. 
+
+To display the Layer 2 Status, you can do ```show interface [Fast/Gigabit]Ethernet x/x/x```. 
