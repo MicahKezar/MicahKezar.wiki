@@ -92,7 +92,9 @@ The CLI is simply a text-based method of interacting with software. There is no 
 
 ### Accessing the CLI
 There are multiple ways to access the CLI of a Cisco device. 
+
 The most common case is the "Console Port". Once you configure the device, you can use other protocols to access the router/switch remotely. 
+
 You can use:
 * Telnet
 * SSH
