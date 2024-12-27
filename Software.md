@@ -33,16 +33,16 @@ The commands are also hierarchical. There's global mode, interface mode, and lin
 # Copying Config Files
 We are going to go over the process of reverting back to a default configuration file, copying config files to your PC, and then copying config files from your PC.
 
-## Factory Resetting Router/Switch Config
+## Factory Resetting Router Config
 To bring a switch to a factory default state on a router, you can simply type ```write erase```, or ```wr erase```. This erases the NVRAM content.
-
-The preferred command for the CCNA is ```erase startup```.
 
 Lastly, there's the running config. To clear it, you need to ```reload``` the Router. 
 
-On a switch, it's almost identical. However, you need to erase the ```vlan.dat``` file. The VLAN and VTP stuff will still be on the switch otherwise. 
+## Factory Resetting Switch Config
+On a switch, the process is almost identical. 
+After you run ```write erase```, you need to erase the ```vlan.dat``` file. The VLAN and VTP stuff will still be on the switch otherwise. 
 
-To delete it, you type ```delete flash:vlan.dat```. Be very careful with this command. Deleting ```flash:``` would be disastrous. Afterwards, you can reload the switch. Don't save the configuration. 
+To delete it, you type ```delete flash:vlan.dat```. Be very careful with this command. Deleting ```flash:``` would be disastrous. Afterwards, you can ```reload``` the switch. Don't save the configuration. 
 
 ## Saving New Config to Flash Memory
 If you ever want to convert a switch back to a default configuration, you can save the new running config to flash memory.
