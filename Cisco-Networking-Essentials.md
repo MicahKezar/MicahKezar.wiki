@@ -79,7 +79,7 @@ It can also be Primary Memory, or Shared Memory.
 
 DRAM is used for Routing, ARP, and MAC tables. Your Running-Config is also in the DRAM. 
 
-# Cisco IOS
+# Software
 ## Intro to Cisco IOS
 Cisco develops different software for different platforms
 Most current Cisco devices use IOS-XE or IOS-XR
@@ -105,3 +105,4 @@ The commands are also hierarchical. There's global mode, interface mode, and lin
 
 ### Additional Notes
 ```end``` does the same thing as ```exit``` in global configuration mode, except ```end``` brings you all the way back to the Privileged EXEC mode. 
+
