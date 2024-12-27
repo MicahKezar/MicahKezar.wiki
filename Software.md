@@ -43,4 +43,6 @@ To delete it, you type ```delete flash:vlan.dat```. Be very careful with this co
 
 If you ever want to convert a switch back to a default configuration, you can save the new running config to flash memory.
 
-To do this, type ```copy run flash:[insert name here]```
+To do this, type ```copy run flash:[insert name here]```. We can do ```copy run flash:default-config```
+
+To revert back to this file, we can do ```config replace flash:default-config```. This will replace the running config with the default-config we made. 
