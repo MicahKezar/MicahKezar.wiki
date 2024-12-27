@@ -36,6 +36,8 @@ We are going to go over the process of reverting back to a default configuration
 ## Factory Resetting Router Config
 To bring a switch to a factory default state on a router, you can simply type ```write erase```, or ```wr erase```. This erases the NVRAM content.
 
+The command ```erase startup`` is another preferred method.
+
 Lastly, there's the running config. To clear it, you need to ```reload``` the Router. 
 
 ## Factory Resetting Switch Config
@@ -48,6 +50,9 @@ To delete it, you type ```delete flash:vlan.dat```. Be very careful with this co
 If you ever want to convert a switch back to a default configuration, you can save the new running config to flash memory.
 
 To do this, type ```copy run flash:[insert name here]```. We can do ```copy run flash:default-config```
+
+### Read Config Before Swapping
+To read your newly saved configuration file, you can type: ```more flash:Test-Config```.
 
 ## Replace Running Config With Newly Saved Config
 To revert back to this file, we can do ```config replace flash:default-config```. This will replace the running config with the default-config we made. 
