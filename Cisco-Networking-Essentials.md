@@ -96,3 +96,7 @@ There are multiple ways to access the CLI of a Cisco device.
 The most common case is the "Console Port". Once you configure the device, you can use other protocols to access the router/switch remotely. You can use:
 * Telnet
 * SSH
+
+### CLI Command Features
+Cisco IOS commands follow the structure of: command + keyword + argument
+You can also abbreviate commands. Instead of typing ```show ip interface brief```, you can do ```sh ip int br```.
