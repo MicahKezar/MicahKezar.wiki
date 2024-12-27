@@ -127,7 +127,7 @@ However, if it says Switchport: Disabled, then that port has:
 ```
 !
 interface GigabitEthernet0/1
-> no switchport
-> ip address 1.1.1.1 255.255.255.0
+  no switchport
+  ip address 1.1.1.1 255.255.255.0
 end
 ```
