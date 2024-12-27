@@ -1,21 +1,21 @@
-## Intro to Cisco IOS
+# Intro to Cisco IOS
 Cisco develops different software for different platforms
 Most current Cisco devices use IOS-XE or IOS-XR
 The CLI is simply a text-based method of interacting with software. There is no GUI, just a command line interface (CLI).
 
-### There are 3 main objectives of the CLI:
+## There are 3 main objectives of the CLI:
 * To issue commands for monitoring and verification (```show```, or ```sh``` commands)
 * To view real-time operation of protocols/features (```debug``` commands)
 * To issue commands to the cisco device for management (```configuration```, or ```conf``` commands)
 
-### Accessing the CLI
+## Accessing the CLI
 There are multiple ways to access the CLI of a Cisco device. 
 
 The most common case is the "Console Port". Once you configure the device, you can use other protocols to access the router/switch remotely. You can use:
 * Telnet
 * SSH
 
-### CLI Command Features
+## CLI Command Features
 Cisco IOS commands follow the structure of: command + keyword + argument
 You can also abbreviate commands. Instead of typing ```show ip interface brief```, you can do ```sh ip int br```.
 
@@ -27,13 +27,13 @@ The commands are also hierarchical. There's global mode, interface mode, and lin
 
 **Router(config-router)#** - Router Config Mode
 
-### Additional Notes
+## Additional Notes
 ```end``` does the same thing as ```exit``` in global configuration mode, except ```end``` brings you all the way back to the Privileged EXEC mode. 
 
-## Copying Config Files
+# Copying Config Files
 We are going to go over the process of reverting back to a default configuration file, copying config files to your PC, and then copying config files from your PC.
 
-### Factory Resetting Router/Switch Config
+## Factory Resetting Router/Switch Config
 To bring a switch to a factory default state on a router, you can simply type ```write erase```, or ```wr erase```. This erases the NVRAM content.
 
 The preferred command for the CCNA is ```erase startup-config```.
@@ -44,18 +44,29 @@ On a switch, it's almost identical. However, you need to erase the ```vlan.dat``
 
 To delete it, you type ```delete flash:vlan.dat```. Be very careful with this command. Deleting ```flash:``` would be disastrous. Afterwards, you can reload the switch. Don't save the configuration. 
 
-### Saving New Config to Flash Memory
+## Saving New Config to Flash Memory
 If you ever want to convert a switch back to a default configuration, you can save the new running config to flash memory.
 
 To do this, type ```copy run flash:[insert name here]```. We can do ```copy run flash:default-config```
 
-### Replace Running Config With Newly Saved Config
+## Replace Running Config With Newly Saved Config
 To revert back to this file, we can do ```config replace flash:default-config```. This will replace the running config with the default-config we made. 
 
 When you use config replace on a switch, it does not affect your VTP file. You aren't TRULY going back to a default configuration. 
 
-### Save Config to PC
+## Save Config to PC
+There are multiple ways to save your config.
+
+### Text Editor Method
 One easy way you can do this is by opening up a text editor. If you only want to copy a part of the config, you can highlight the ```show run``` output, copy, and paste it into notepad. 
 
 The command ```terminal length```, or ```term len```, sets the amount of lines the console will output before you get hit with the  
 `--More--` marker.
+
+### SecureCRT Method
+In your Cisco CLI, get ready to run your ```show run```. Go to SecureCRT, go to Transfer, Receive ASCII. Save it to your desktop, and give it a name. Click receive. 
+
+The moment you click it, anything that is shown on the monitor will be captured as a text file. Since you already have   
+```show run``` ready to send as a command, you can just run the command. 
+
+Then go back to Transfer, uncheck Receive ASCII. The entire config has now been saved. 
