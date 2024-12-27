@@ -97,4 +97,5 @@ There are several "Quality of Life" commands that should be known when configuri
 The first basic command we'll learn is to solve the issue of SYSLOG messages popping up while you're typing in commands in the CLI. 
 If you go to ```line con 0```, you can type ```logging synchronous```. This will keep the command you're typing in-tact and wont merge lines. 
 
-
+## Prevent DNS Resolution Attempts for Invalid Commands
+To do this, go into your ```conf t```, and run ```no ip domain-lookup```.
