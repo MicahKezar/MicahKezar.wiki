@@ -1,4 +1,4 @@
-# Cisco Networking Essentials: Topics
+# Topics
 ## [[Overview]]
 ## [[Equipment & Hardware]]
 ## [[Software]]
