@@ -36,7 +36,7 @@ We are going to go over the process of reverting back to a default configuration
 ## Factory Resetting Router Config
 To bring a switch to a factory default state on a router, you can simply type ```write erase```, or ```wr erase```. This erases the NVRAM content.
 
-The command ```erase startup`` is another preferred method.
+The command ```erase startup``` is another preferred method.
 
 Lastly, there's the running config. To clear it, you need to ```reload``` the Router. 
 
