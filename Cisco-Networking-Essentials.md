@@ -112,3 +112,13 @@ The commands are also hierarchical. There's global mode, interface mode, and lin
 ### Additional Notes
 ```end``` does the same thing as ```exit``` in global configuration mode, except ```end``` brings you all the way back to the Privileged EXEC mode. 
 
+## Copying Config Files
+To bring a switch to a factory default state on a router, you can simply type ```write erase```, or ```wr erase```. This erases the NVRAM content.
+
+The preferred command for the CCNA is ```erase startup-config```.
+
+Lastly, there's the running config. To clear it, you need to ```reload``` the Router. 
+
+On a switch, it's almost identical. However, you need to erase the ```vlan.dat``` file. The VLAN and VTP stuff will still be on the switch otherwise. 
+
+To delete it, you type ```delete flash:vlan.dat```. Be very careful with this command. Deleting ```flash:``` would be disastrous.  
