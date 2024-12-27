@@ -143,3 +143,11 @@ The command is as simple as typing ```show interface trunk```.
 ### Display Routing Table
 Again, the command is as simple as typing ```show ip route```.   
 You have the codes at the top to specify how the route was found. R for Rip, O for OSPF, etc.
+
+## Display all routing protocols
+You can do ```show ip protocols```.   
+This will give you a list of all the protocols being used by the switch. 
+
+## Display Routing Protocol Neighbor Relationships
+There are several Routing Protocols that create neighbor relationships, like OSPF, EIGRP, ISIS, BGP, etc. To see these neighbors, you can use:  
+```show ip [protocol] neighbor```.
