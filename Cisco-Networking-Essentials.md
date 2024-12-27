@@ -88,4 +88,4 @@ The CLI is simply a text-based method of interacting with software. There is no 
 There are 3 main objectives of the CLI:
 * To issue commands for monitoring and verification (```show``` commands)
 * To view real-time operation of protocols/features (```debug``` commands)
-* To issue commands to the cisco device for management (```configuration```, or 'conf' commands)
+* To issue commands to the cisco device for management (```configuration```, or ```conf``` commands)
