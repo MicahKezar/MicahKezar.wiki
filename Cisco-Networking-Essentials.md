@@ -83,9 +83,16 @@ DRAM is used for Routing, ARP, and MAC tables. Your Running-Config is also in th
 ## Intro to Cisco IOS
 Cisco develops different software for different platforms
 Most current Cisco devices use IOS-XE or IOS-XR
-
 The CLI is simply a text-based method of interacting with software. There is no GUI, just a command line interface (CLI).
-There are 3 main objectives of the CLI:
+
+### There are 3 main objectives of the CLI:
 * To issue commands for monitoring and verification (```show```, or ```sh``` commands)
 * To view real-time operation of protocols/features (```debug``` commands)
 * To issue commands to the cisco device for management (```configuration```, or ```conf``` commands)
+
+### Accessing the CLI
+There are multiple ways to access the CLI of a Cisco device. 
+The most common case is the "Console Port". Once you configure the device, you can use other protocols to access the router/switch remotely. 
+You can use:
+* Telnet
+* SSH
