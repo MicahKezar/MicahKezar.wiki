@@ -40,3 +40,7 @@ Lastly, there's the running config. To clear it, you need to ```reload``` the Ro
 On a switch, it's almost identical. However, you need to erase the ```vlan.dat``` file. The VLAN and VTP stuff will still be on the switch otherwise. 
 
 To delete it, you type ```delete flash:vlan.dat```. Be very careful with this command. Deleting ```flash:``` would be disastrous. Afterwards, you can reload the switch. Don't save the configuration. 
+
+If you ever want to convert a switch back to a default configuration, you can save the new running config to flash memory.
+
+To do this, type ```copy run flash:[insert name here]```
