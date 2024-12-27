@@ -139,3 +139,7 @@ This means that port is a Layer 3 Routed Interface, hence why it has an ip addre
 
 ### Display VLAN Trunks
 The command is as simple as typing ```show interface trunk```.
+
+### Display Routing Table
+Again, the command is as simple as typing ```show ip route```.   
+You have the codes at the top to specify how the route was found. R for Rip, O for OSPF, etc.
