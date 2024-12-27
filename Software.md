@@ -107,8 +107,9 @@ But the command for the banner/motd is ```banner motd [delimiter]```
 You can also do ```banner login [delimiter]```  
 For the delimiter, put a symbol down. For example,   
 ```
-banner motd # 
-One Line
-Another Line
-End #
+Router(config)# banner motd # 
+Enter TEXT message. End with the chartacter '#'
+Router(config)# One Line
+Router(config)# Another Line
+Router(config)# End #
 ```
