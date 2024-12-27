@@ -89,3 +89,12 @@ enable
 conf t
 !
 ```
+
+# Basic Cisco IOS Software Commands
+There are several "Quality of Life" commands that should be known when configuring a Router or Switch.
+
+## Preventing Syslog / Event Messages From Interrupting The Commands You Type
+The first basic command we'll learn is to solve the issue of SYSLOG messages popping up while you're typing in commands in the CLI. 
+If you go to ```line con 0```, you can type ```logging synchronous```. This will keep the command you're typing in-tact and wont merge lines. 
+
+
