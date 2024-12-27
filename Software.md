@@ -69,4 +69,18 @@ In your Cisco CLI, get ready to run your ```show run```. Go to SecureCRT, go to 
 The moment you click it, anything that is shown on the monitor will be captured as a text file. Since you already have   
 ```show run``` ready to send as a command, you can just run the command. 
 
-Then go back to Transfer, uncheck Receive ASCII. The entire config has now been saved. 
+Then go back to Transfer, uncheck Receive ASCII. The entire config has now been saved. It will save as a .file, but you can use notepad to open it. 
+
+## Send Config From PC to Router/Switch
+All you have to do is copy the config file, go to your CLI, type in ```conf t```, and right click paste.
+
+### SecureCRT Method
+You can go to to Transfer, Send ASCII, and select the .file you originally got from the Receive ASCII step. It will run the file into the SecureCRT window.
+
+You may have an issue where you were not in a privilege exec mode when running the config. Ensure you either run ```enable``` and ```conf t``` in the terminal, or you can add those commands to the config file by adding:  
+```
+enable
+!
+conf t
+!
+```
