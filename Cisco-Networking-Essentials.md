@@ -86,6 +86,6 @@ Most current Cisco devices use IOS-XE or IOS-XR
 
 The CLI is simply a text-based method of interacting with software. There is no GUI, just a command line interface (CLI).
 There are 3 main objectives of the CLI:
-* To issue commands for monitoring and verification (```show``` commands)
+* To issue commands for monitoring and verification (```show```, or ```sh``` commands)
 * To view real-time operation of protocols/features (```debug``` commands)
 * To issue commands to the cisco device for management (```configuration```, or ```conf``` commands)
