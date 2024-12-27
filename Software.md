@@ -119,4 +119,15 @@ There are several ways to monitor or view your interfaces. You can do: ```show i
 
 To display the Layer 2 Status, you can do ```show interface [Fast/Gigabit]Ethernet x/x```. 
 
-On Multi-Layer Switches, you can see the switchport mode its set to. In this case, try: ```show interface GigabitEthernet 0/0 switchport```
+On Multi-Layer Switches, you can see the switchport mode its set to. In this case, try:  
+```show interface GigabitEthernet 0/0 switchport```  
+You can see a bunch of Layer 2-related information, especially the Operational Mode. It can be Access, Trunk, etc.  
+
+However, if it says Switchport: Disabled, then that port has:
+```
+!
+interface GigabitEthernet0/1
+> no switchport
+> ip address 1.1.1.1 255.255.255.0
+end
+```
