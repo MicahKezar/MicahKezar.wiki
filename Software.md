@@ -99,3 +99,16 @@ If you go to ```line con 0```, you can type ```logging synchronous```. This will
 
 ## Prevent DNS Resolution Attempts for Invalid Commands
 To do this, go into your ```conf t```, and run ```no ip domain-lookup```.
+
+## BANNER!!!!!!
+This is the best command ever. After the typical "Authorized Use Only" Warning, One of my favorite things to say is "Violators will be subnetted into a thousand little pieces and sent forcibly through the Network Layer."
+
+But the command for the banner/motd is ```banner motd [delimiter]```  
+You can also do ```banner login [delimiter]```  
+For the delimiter, put a symbol down. For example,   
+```
+banner motd # 
+One Line
+Another Line
+End #
+```
