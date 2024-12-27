@@ -102,3 +102,6 @@ Cisco IOS commands follow the structure of: command + keyword + argument
 You can also abbreviate commands. Instead of typing ```show ip interface brief```, you can do ```sh ip int br```.
 
 The commands are also hierarchical. There's global mode, interface mode, and line mode.
+
+### Additional Notes
+```end``` does the same thing as ```exit``` in global configuration mode, except end brings you all the way back to the Privileged EXEC mode. 
