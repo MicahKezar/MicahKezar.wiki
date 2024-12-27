@@ -78,3 +78,14 @@ It only contains its memory when the device is on. Once it's off, the memory is 
 It can also be Primary Memory, or Shared Memory. 
 
 DRAM is used for Routing, ARP, and MAC tables. Your Running-Config is also in the DRAM. 
+
+# Cisco IOS
+## Intro to Cisco IOS
+Cisco develops different software for different platforms
+Most current Cisco devices use IOS-XE or IOS-XR
+
+The CLI is simply a text-based method of interacting with software. There is no GUI, just a command line interface (CLI).
+There are 3 main objectives of the CLI:
+* To issue commands for monitoring and verification (```show``` commands)
+* To view real-time operation of protocols/features (```debug``` commands)
+* To issue commands to the cisco device for management (```configuration```, or 'conf' commands)
