@@ -57,4 +57,4 @@ When you use config replace on a switch, it does not affect your VTP file. You a
 ### Save Config to PC
 One easy way you can do this is by opening up a text editor. If you only want to copy a part of the config, you can highlight the ```show run``` output, copy, and paste it into notepad. 
 
-The command ```terminal length```, or ```term len```, sets the amount of lines the console will output before you get hit with the ```--More--``` marker.
+The command ```terminal length```, or ```term len```, sets the amount of lines the console will output before you get hit with the `--More--` marker.
