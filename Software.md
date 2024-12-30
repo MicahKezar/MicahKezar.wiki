@@ -164,6 +164,9 @@ The configuration register is 16-bits located in the NVRAM.
 It controls the boot characteristics of the router/switch
 It starts with bit 00 and goes up to 15. Bit 04 is not used for anything. 
 
+### The Hex Value by Default is 0x2102
+The table below shows how each bit (whether enabled or disabled) can be found within the hex.
+
 | Total Value (Sum of Bits) | **Bit 15** | **Bit 14** | **Bit 13** | **Bit 12** |
 |---------------------------|------------|------------|------------|------------|
 | **2**                     | 0          | 0          | 1          | 0          |
