@@ -231,7 +231,7 @@ Set to 000 (9600 baud) by Default.
 > Most documents only mention bits 11 and 12. With those two bits, there was supposedly 4 baud speeds. But bit 05 has relevancy.  
 > As a result, there's actually 8 possible baud speeds. All 3 bits set to 0 results in 9600 (default.) You can go up to a maximum baud rate of 115,200 if all 3 bits are set to 1. 
 >
-> What is this used for? For example, if someone removes your Cisco IOS and your flash memory IOS, then you'll have to use X-Modem or Y-Modem to download your IOS image over the console port. They can be pretty big. It can take many hours if the baud rate is 9600. By changing the configuration register to set the baud rate to something higher, you can minimize the amount of time it would take. 
+> What is this used for? For example, if someone removes your Cisco IOS and your flash memory IOS, then you'll have to use XModem or YModem to download your IOS image over the console port. They can be pretty big. It can take many hours if the baud rate is 9600. By changing the configuration register to set the baud rate to something higher, you can minimize the amount of time it would take. 
 
 ## **Bit 13**  
 Set to 1 by Default.  
@@ -310,3 +310,14 @@ Switch#copy flash:config.text running-config
 ```
 
 Now we can `enable secret` to a password we actually know.
+
+# Upgrade Procedure for Cisco IOS
+We are going to upgrade/downgrade the software using TFTP, tftpdnld, flash memory, and XModem.
+
+The step-by-step procedure goes as follows: 
+* Save the existing IOS image
+* Download the new IOS to your laptop (or TFTP server).
+* Choose to upgrade/downgrade the device either over the network or locally. 
+
+## TFTP
+Make sure router/switch has an IP address, and that the router/switch can ping the TFTP server.
