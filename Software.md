@@ -159,18 +159,18 @@ This protocol is periodically being sent out across the network to detect all of
 ### Display Memory Locations & File Names
 This can be done with ```dir all```. Very simple. 
 
-## Configuration Register
+# Configuration Register
 The configuration register is 16-bits located in the NVRAM.
 It controls the boot characteristics of the router/switch
 It starts with bit 00 and goes up to 15. Bit 04 is not used for anything. 
 
-* **Bits 00-03**  
+## **Bits 00-03**  
 By Default, the bit positions are 00010.  
 
 > Bits 00-03 controls when the device boots up if it's going to look for the cisco IOS image in flash memory, or if it's going to send out a broadcast netboot request trying to see if there's any TFTP servers with the IOS image, or if it will be in ROM On.
 
 
-* **Bit 06**  
+## **Bit 06**  
 Set to 0 by Default.  
 
 > Causes system software to ignore NVRAM contents.  
@@ -180,7 +180,7 @@ Set to 0 by Default.
 >
 > From there, you can change your configuration register. If you set bit 06 to a 1, it will tell the device to ignore the startup-configuration file. This will give you access to enable mode. By default, the bit is set to 0. 
 
-* **Bit 07**  
+## **Bit 07**  
 Set to 0 by Default.  
 
 > If enabled to 1, it enables the "Original Equipment Manufacturer" (OEM) Bit. The only thing this does is remove the Restricted Rights Legend from the boot sequence. 
@@ -188,24 +188,24 @@ Set to 0 by Default.
 > Here's a beautiful screenshot of the Restricted Rights Legend I found online:
 > ![image](https://github.com/user-attachments/assets/8136025c-7417-443f-b5a0-3e3dfc844329)
 
-* **Bit 08**  
+## **Bit 08**  
 Set to 1 by Default.  
 
 > Disables the break function. It only works for the first 10 seconds or so during the boot-up process. So if you want to get into ROM-On, you have to hurry up. Otherwise, it will not work.
 >
 > If you set it to 0, you can break at any time.
 
-* **Bit 09**  
+## **Bit 09**  
 Set to 0 by Default.
 
 > Uses secondary bootstrap. 99% of all Cisco Routers / Switches do not use a secondary bootstrap and Cisco advises against setting a secondary bootstrap. 
 
-* **Bit 10**  
+## **Bit 10**  
 Set to 0 by Default.  
 
 > Broadcasts IP with all zeros.
 
-* **Bits 05, 11-12**  
+## **Bits 05, 11-12**  
 Set to 000 (9600 baud) by Default.
 
 > Defines the console baud rate.
@@ -214,17 +214,17 @@ Set to 000 (9600 baud) by Default.
 >
 > What is this used for? For example, if someone removes your Cisco IOS and your flash memory IOS, then you'll have to use X-Modem or Y-Modem to download your IOS image over the console port. They can be pretty big. It can take many hours if the baud rate is 9600. By changing the configuration register to set the baud rate to something higher, you can minimize the amount of time it would take. 
 
-* **Bit 13**  
+## **Bit 13**  
 Set to 1 by Default.  
 
 > Boots default flash software if network boot fails. 
 
-* **Bit 14**  
+## **Bit 14**  
 Set to 0 by Default.
 
 > Causes IP broadcasts to leave out network numbers.
 
-* **Bit 15**  
+## **Bit 15**  
 Set to 0 by Default.
 
 > Enables diagnostic messages and ignores the contents of NVRAM. If you have a startup-config, it will ignore it.  
@@ -236,3 +236,5 @@ You simply go to the config terminal and use the command `config-register 0x0000
 The two most common 0x entries you will use are 0x2102, and 0x2142. 
 * 2102 is the default. Load IOS from flash as normal. If there is a startup-config in NVRAM, start it up as normal. Set the baud rate to 9600. 
 * 2142 This does everything 2102 does, except 2142 ignores the startup-config. It'll load IOS as normal, set the baud rate to 9600, but the '4' will ignore NVRAM / the startup-config.
+
+## Performing Password Recovery
