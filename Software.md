@@ -317,7 +317,45 @@ We are going to upgrade/downgrade the software using TFTP, tftpdnld, flash memor
 The step-by-step procedure goes as follows: 
 * Save the existing IOS image
 * Download the new IOS to your laptop (or TFTP server).
-* Choose to upgrade/downgrade the device either over the network or locally. 
+* Choose to upgrade/downgrade the device either over the network or locally. (The process of upgrading/downgrading is exactly the same).
 
 ## TFTP
 Make sure router/switch has an IP address, and that the router/switch can ping the TFTP server.
+Delete existing IOS in flash if there is not enough memory
+
+First things first, do `enable` followed by `show version`. In the output, you'll see what the System Image File is.  
+Afterwards, if you do `dir flash`, you can see how much free flash memory space you have. 
+
+### Step One
+Make sure you have network connectivity on the Router/Switch. `show ip int br`, make sure it has an IP and that it's up, and ping your TFTP server (laptop).
+
+The free program being used is TFTPd64 by Ph. Jounin. You point the Current Directory to where your Cisco IOS folder is, and make sure it's using the correct server interface. (In the example, the laptop on the given interface has the IP 1.1.1.2)
+
+### Step Two
+Now we can copy the IOS file. We will run `copy tftp: flash:`. It will prompt you for the address, (in this case, 1.1.1.2).  
+Next, it will ask you if you want to change the destination filename. Just keep it the same. 
+It should begin to download the IOS file from the laptop TFTP server to the Router/Switch. 
+To verify, run `dir flash:`. Check to see if the newly downloaded file is there. 
+
+When the device boots, it will boot the very first flash memory image it will find. To boot to a specific image, do `boot system flash:filename.bin`
+
+## TFTPDNLD 
+Same steps as TFTP but done in ROMmon mode. If you type `set` into rommon, you can see the boot image you're currently on. 
+``` 
+rommon 1 > IP_ADDRESS=1.1.1.1
+rommon 2 > IP_SUBNET_MASK=255.255.255.0
+rommon 3 > DEFAULT_GATEWAY=1.1.1.2
+rommon 4 > TFTP_SERVER=1.1.1.2
+rommon 5 > TFTP_FILE=filename.bin
+rommon 6 > tftpdnld -r
+```
+
+## XModem
+This is used for situations where you might not have an IOS at all.  
+Step 1! Set the baud rate to the fastest possible. **0x3922 would change your baud rate to the fastest possible.** 
+`rommon 1 > confreg 0x3922` and change your baud rate in SecureCRT.
+
+Now we can begin the XMODEM process.  
+`xmodem -r filename.bin`
+It will then say, "ready to receive file." In SecureCRT, you can go to Transfer -> Send XModem, and select the file. It will take a very long time, but it should work. 
+
