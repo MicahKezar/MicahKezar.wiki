@@ -231,7 +231,7 @@ Set to 0 by Default.
 > It gives you a bunch of additional information in the bootup process. 
 
 ### Modifying the Configuration Register
-You simply go to the config terminal, and use the command `config-register 0x0000` or 'confreg 0xFFFF'. 
+You simply go to the config terminal and use the command `config-register 0x0000`, or `confreg 0xFFFF`. 
 
 The two most common 0x entries you will use are 0x2102, and 0x2142. 
 * 2102 is the default. Load IOS from flash as normal. If there is a startup-config in NVRAM, start it up as normal. Set the baud rate to 9600. 
