@@ -288,3 +288,25 @@ When prompted to enter the initial configuration, type no.
 Import the startup-config by running `enable` and `dir nvram:`. 
 Lastly, we can do `copy nvram:startup-config running-config`. Now that we've bypassed the enable blockade, we can run a conf t and change the secret to something we know. `enable secret SuperSecret`.
 
+## Password Recovery on a Switch
+This process is a little bit different than the router.
+
+### Step One
+Unplug the switch and plug it back in. Once you plug it back in, press the mode button on the front of the switch until the system light briefly blinks amber, then goes back to green. Once this is done, your switch will be in a different `switch: ` state. 
+
+### Step Two
+type in `flash_init`, followed by `dir flash:`. Inside this directory, we will want to `rename flash:config.text flash:config.text.old`. We can re-run `dir flash: ` to ensure it took the name.
+
+### Step Three
+We can type in the `boot` command, it won't find the configuration file, and we will be back in the initial configuration dialogue. Type no. 
+
+### Step Four
+Similar to the steps for the router, we do the same thing (except rename the config.text).
+```
+Switch>en
+Switch#dir flash: 
+Switch#rename flash:config.text.old flash:config.text
+Switch#copy flash:config.text running-config
+```
+
+Now we can `enable secret` to a password we actually know.
