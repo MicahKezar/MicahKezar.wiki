@@ -166,7 +166,7 @@ It starts with bit 00 and goes up to 15. Bit 04 is not used for anything.
 
 ### Bits 00-03
 By default, the bit position is 00010.  
-Bits 00-03 controls when the device boots up if its going to look for the cisco IOS image in flash memory, or if it's going to send out a broadcast netboot request trying to see if there's any TFTP servers with the IOS image, or if it will be in ROM On.
+Bits 00-03 controls when the device boots up if it's going to look for the cisco IOS image in flash memory, or if it's going to send out a broadcast netboot request trying to see if there's any TFTP servers with the IOS image, or if it will be in ROM On.
 
 
 ### Bit 06
@@ -177,4 +177,9 @@ Let's say you need to do password recovery on a Cisco device. If you don't know 
 From there, you can change your configuration register. If you set bit 06 to a 1, it will tell the device to ignore the startup-configuration file. This will give you access to enable mode. By default, the bit is set to 0. 
 
 ### Bit 07
-Set to 0 by default.
+Set to 0 by default. 
+
+If enabled to 1, it enables the "Original Equipment Manufacturer" (OEM) Bit. The only thing this does is remove the Restricted Rights Legend from the boot sequence. 
+
+Here's a beautiful screenshot of the Restricted Rights Legend I found online:
+![image](https://github.com/user-attachments/assets/8136025c-7417-443f-b5a0-3e3dfc844329)
