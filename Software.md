@@ -267,7 +267,16 @@ For password recovery, it must be done physically on a console port with a lapto
 
 ## Password Recovery on a Router
 Step one: Power Cycle the Router. All unsaved changes will be lost (not that it really matters, you can't access the switch in the first place.)
-Step two: Don't let it go through the complete boot sequence. As it's booting up, we want to break the process and get into ROMmon state.
-Step three: While in ROMmon state, we want to change Bit 06 to a 1, so it ignores NVRAM (startup-config) changes. Then we can go into privilege EXEC mode. 
+Step two: Don't let it go through the complete boot sequence. As it's booting up, we want to break the process and get into ROMmon state.  
+In SecureCRT, you can go to Edit -> Send Break.
+Step three: While in ROMmon state, we want to change Bit 06 to a 1, so it ignores NVRAM (startup-config) changes. And if we remember, changing bit 06 to a value of 1 makes the total number for that hex spot 4 instead of 0.  
+So, we can go into privilege EXEC mode and type:  
+```
+rommon 1 > confreg 0x2142
+
+You must reset or power cycle for the new config to take effect
+rommon 2 > reset
+
+```
 Step four: Import the startup-config.
 
