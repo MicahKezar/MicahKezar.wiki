@@ -166,19 +166,21 @@ It starts with bit 00 and goes up to 15. Bit 04 is not used for anything.
 
 * Bits 00-03
 By Default, the bit positions are 00010.  
+
 Bits 00-03 controls when the device boots up if it's going to look for the cisco IOS image in flash memory, or if it's going to send out a broadcast netboot request trying to see if there's any TFTP servers with the IOS image, or if it will be in ROM On.
 
 
 * Bit 06
 Set to 0 by Default.  
-Causes system software to ignore NVRAM contents. 
 
+Causes system software to ignore NVRAM contents.  
 Why is this important?  
 Let's say you need to do password recovery on a Cisco device. If you don't know the enable password or the enable secret, you have to be physically next to the device. When you power cycle the device and hit the break key when its starting, it will boot into ROM On.  
 From there, you can change your configuration register. If you set bit 06 to a 1, it will tell the device to ignore the startup-configuration file. This will give you access to enable mode. By default, the bit is set to 0. 
 
 * Bit 07
 Set to 0 by Default.  
+
 If enabled to 1, it enables the "Original Equipment Manufacturer" (OEM) Bit. The only thing this does is remove the Restricted Rights Legend from the boot sequence. 
 
 Here's a beautiful screenshot of the Restricted Rights Legend I found online:
@@ -186,36 +188,43 @@ Here's a beautiful screenshot of the Restricted Rights Legend I found online:
 
 * Bit 08
 Set to 1 by Default.  
+
 Disables the break function. It only works for the first 10 seconds or so during the boot-up process. So if you want to get into ROM-On, you have to hurry up. Otherwise, it will not work.
 
 If you set it to 0, you can break at any time.
 
-### Bit 09
+* Bit 09
 Set to 0 by Default.
+
 Uses secondary bootstrap. 99% of all Cisco Routers / Switches do not use a secondary bootstrap and Cisco advises against setting a secondary bootstrap. 
 
-### Bit 10
+* Bit 10
 Set to 0 by Default.  
+
 Broadcasts IP with all zeros.
 
-### Bits 05, 11-12
-Defines the console baud rate (default setting is set to 9600 baud).  
-Most documents only mention bits 11 and 12. With those two bits, there was supposedly 4 baud speeds. But bit 05 has relevancy.  
+* Bits 05, 11-12
+Set to 000 (9600 baud) by Default.
 
+Defines the console baud rate.
+Most documents only mention bits 11 and 12. With those two bits, there was supposedly 4 baud speeds. But bit 05 has relevancy.  
 As a result, there's actually 8 possible baud speeds. All 3 bits set to 0 results in 9600 (default.) You can go up to a maximum baud rate of 115,200 if all 3 bits are set to 1. 
 
 What is this used for? For example, if someone removes your Cisco IOS and your flash memory IOS, then you'll have to use X-Modem or Y-Modem to download your IOS image over the console port. They can be pretty big. It can take many hours if the baud rate is 9600. By changing the configuration register to set the baud rate to something higher, you can minimize the amount of time it would take. 
 
-### Bit 13
+* Bit 13
 Set to 1 by Default.  
+
 Boots default flash software if network boot fails. 
 
-### Bit 14
+* Bit 14
 Set to 0 by Default.
+
 Causes IP broadcasts to leave out network numbers.
 
-### Bit 15
+* Bit 15
 Set to 0 by Default.
+
 Enables diagnostic messages and ignores the contents of NVRAM. If you have a startup-config, it will ignore it.  
 It gives you a bunch of additional information in the bootup process. 
 
