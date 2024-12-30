@@ -164,10 +164,26 @@ The configuration register is 16-bits located in the NVRAM.
 It controls the boot characteristics of the router/switch
 It starts with bit 00 and goes up to 15. Bit 04 is not used for anything. 
 
+| Default Hex Number (0x2102) | **Bit 15** | **Bit 14** | **Bit 13** | **Bit 12** |
+|-----------------------------|------------|------------|------------|------------|
+| **2**                       | 0          | 0          | 1          | 0          |
+
+| Default Hex Number (0x2102) | **Bit 11** | **Bit 10** | **Bit 09** | **Bit 08** |
+|-----------------------------|------------|------------|------------|------------|
+| **1**                       | 0          | 0          | 0          | 1          |
+
+| Default Hex Number (0x2102) | **Bit 07** | **Bit 06** | **Bit 05** | **Bit 04** |
+|-----------------------------|------------|------------|------------|------------|
+| **0**                       | 0          | 0          | 0          | 0          |
+
+| Default Hex Number (0x2102) | **Bit 03** | **Bit 02** | **Bit 01** | **Bit 00** |
+|-----------------------------|------------|------------|------------|------------|
+| **2**                       | 0          | 0          | 1          | 0          |
+
 ## **Bits 00-03**  
 By Default, the bit positions are 00010.  
 
-> Bits 00-03 controls when the device boots up if it's going to look for the cisco IOS image in flash memory, or if it's going to send out a broadcast netboot request trying to see if there's any TFTP servers with the IOS image, or if it will be in ROM On.
+> Bits 00-03 controls when the device boots up if it's going to look for the cisco IOS image in flash memory, or if it's going to send out a broadcast netboot request trying to see if there's any TFTP servers with the IOS image, or if it will be in ROMmon.
 
 
 ## **Bit 06**  
@@ -176,7 +192,7 @@ Set to 0 by Default.
 > Causes system software to ignore NVRAM contents.  
 >
 > Why is this important?  
-> Let's say you need to do password recovery on a Cisco device. If you don't know the enable password or the enable secret, you have to be physically next to the device. When you power cycle the device and hit the break key when its starting, it will boot into ROM On.  
+> Let's say you need to do password recovery on a Cisco device. If you don't know the enable password or the enable secret, you have to be physically next to the device. When you power cycle the device and hit the break key when its starting, it will boot into ROMmon.  
 >
 > From there, you can change your configuration register. If you set bit 06 to a 1, it will tell the device to ignore the startup-configuration file. This will give you access to enable mode. By default, the bit is set to 0. 
 
@@ -230,11 +246,25 @@ Set to 0 by Default.
 > Enables diagnostic messages and ignores the contents of NVRAM. If you have a startup-config, it will ignore it.  
 > It gives you a bunch of additional information in the bootup process. 
 
-### Modifying the Configuration Register
+## Modifying the Configuration Register
 You simply go to the config terminal and use the command `config-register 0x0000`, or `confreg 0xFFFF`. 
 
 The two most common 0x entries you will use are 0x2102, and 0x2142. 
 * 2102 is the default. Load IOS from flash as normal. If there is a startup-config in NVRAM, start it up as normal. Set the baud rate to 9600. 
 * 2142 This does everything 2102 does, except 2142 ignores the startup-config. It'll load IOS as normal, set the baud rate to 9600, but the '4' will ignore NVRAM / the startup-config.
 
-## Performing Password Recovery
+# Performing Password Recovery
+Note: Password recovery for Nexus Switches is very different. This will focus on Cisco Catalyst routers/switches.
+
+If you don't know the `enable` password/secret, you can recover it. 
+
+You cannot recover an enable secret. The best thing you can do is get back into the running-config and change it to something else, but you'll never be able to get it back.
+
+For password recovery, it must be done physically on a console port with a laptop/pc. 
+
+## Password Recovery on a Router
+Step one: Power Cycle the Router. All unsaved changes will be lost (not that it really matters, you can't access the switch in the first place.)
+Step two: Don't let it go through the complete boot sequence. As it's booting up, we want to break the process and get into ROMmon state.
+Step three: While in ROMmon state, we want to change Bit 06 to a 1, so it ignores NVRAM (startup-config) changes. Then we can go into privilege EXEC mode. 
+Step four: Import the startup-config.
+
