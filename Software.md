@@ -167,7 +167,7 @@ It starts with bit 00 and goes up to 15. Bit 04 is not used for anything.
 * Bits 00-03
 By Default, the bit positions are 00010.  
 
-Bits 00-03 controls when the device boots up if it's going to look for the cisco IOS image in flash memory, or if it's going to send out a broadcast netboot request trying to see if there's any TFTP servers with the IOS image, or if it will be in ROM On.
+> Bits 00-03 controls when the device boots up if it's going to look for the cisco IOS image in flash memory, or if it's going to send out a broadcast netboot request trying to see if there's any TFTP servers with the IOS image, or if it will be in ROM On.
 
 
 * Bit 06
