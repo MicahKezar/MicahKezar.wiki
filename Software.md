@@ -164,12 +164,12 @@ The configuration register is 16-bits located in the NVRAM.
 It controls the boot characteristics of the router/switch
 It starts with bit 00 and goes up to 15. Bit 04 is not used for anything. 
 
-### Bits 00-03
+* Bits 00-03
 By Default, the bit positions are 00010.  
 Bits 00-03 controls when the device boots up if it's going to look for the cisco IOS image in flash memory, or if it's going to send out a broadcast netboot request trying to see if there's any TFTP servers with the IOS image, or if it will be in ROM On.
 
 
-### Bit 06
+* Bit 06
 Set to 0 by Default.  
 Causes system software to ignore NVRAM contents. 
 
@@ -177,14 +177,14 @@ Why is this important?
 Let's say you need to do password recovery on a Cisco device. If you don't know the enable password or the enable secret, you have to be physically next to the device. When you power cycle the device and hit the break key when its starting, it will boot into ROM On.  
 From there, you can change your configuration register. If you set bit 06 to a 1, it will tell the device to ignore the startup-configuration file. This will give you access to enable mode. By default, the bit is set to 0. 
 
-### Bit 07
+* Bit 07
 Set to 0 by Default.  
 If enabled to 1, it enables the "Original Equipment Manufacturer" (OEM) Bit. The only thing this does is remove the Restricted Rights Legend from the boot sequence. 
 
 Here's a beautiful screenshot of the Restricted Rights Legend I found online:
 ![image](https://github.com/user-attachments/assets/8136025c-7417-443f-b5a0-3e3dfc844329)
 
-### Bit 08
+* Bit 08
 Set to 1 by Default.  
 Disables the break function. It only works for the first 10 seconds or so during the boot-up process. So if you want to get into ROM-On, you have to hurry up. Otherwise, it will not work.
 
@@ -218,3 +218,4 @@ Causes IP broadcasts to leave out network numbers.
 Set to 0 by Default.
 Enables diagnostic messages and ignores the contents of NVRAM. If you have a startup-config, it will ignore it.  
 It gives you a bunch of additional information in the bootup process. 
+
