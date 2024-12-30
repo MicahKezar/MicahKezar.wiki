@@ -174,8 +174,10 @@ By Default, the bit positions are 00010.
 Set to 0 by Default.  
 
 > Causes system software to ignore NVRAM contents.  
+
 > Why is this important?  
 > Let's say you need to do password recovery on a Cisco device. If you don't know the enable password or the enable secret, you have to be physically next to the device. When you power cycle the device and hit the break key when its starting, it will boot into ROM On.  
+
 > From there, you can change your configuration register. If you set bit 06 to a 1, it will tell the device to ignore the startup-configuration file. This will give you access to enable mode. By default, the bit is set to 0. 
 
 * Bit 07
