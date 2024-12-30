@@ -230,3 +230,9 @@ Set to 0 by Default.
 > Enables diagnostic messages and ignores the contents of NVRAM. If you have a startup-config, it will ignore it.  
 > It gives you a bunch of additional information in the bootup process. 
 
+### Modifying the Configuration Register
+You simply go to the config terminal, and use the command `config-register 0x0000` or 'confreg 0xFFFF'. 
+
+The two most common 0x entries you will use are 0x2102, and 0x2142. 
+* 2102 is the default. Load IOS from flash as normal. If there is a startup-config in NVRAM, start it up as normal. Set the baud rate to 9600. 
+* 2142 This does everything 2102 does, except 2142 ignores the startup-config. It'll load IOS as normal, set the baud rate to 9600, but the '4' will ignore NVRAM / the startup-config.
