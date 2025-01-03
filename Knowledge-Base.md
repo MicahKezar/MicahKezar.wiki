@@ -19,9 +19,12 @@ Back in the mid-1970's, TFTP was originally designed for transferring small file
 It is a Layer-7 protocol and uses UDP at Layer-4 on Port 69. 
 
 ### TFTP vs FTP
+
+FTP
 * FTP has a rich set of commands to allow files to be sent, received, renamed, deleted, etc.
 * FTP allows many data representation options. 
 
+TFTP
 * TFTP is a lot simpler than FTP and only allows files to be sent and received. 
 * TFTP allows only ASCII or binary file transfers.
 * TFTP also has no login or authentication mechanisms. 
