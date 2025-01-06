@@ -56,3 +56,13 @@ Just like with Telnet, we have our TCP SYN, SYN-ACK, ACK requests followed by th
 When actually looking at the body of the packet, you can see it is in fact encrypted with AES-256 with a Hash-based Message Authentication Code (HMAC) of HMAC-SHA1.
 ![image](https://github.com/user-attachments/assets/4ca97de1-5db4-4a65-afde-027d6d4ea147)
 
+## Ping (Packet Internet Groper)
+It's used to test IP reachability to remote devices. You send a special ICMP packet to the device you want to know the connectivity of.  
+ICMP stands for (Internet Control Messaging Protocol). It uses two message types: 
+* Echo Request
+* Echo Reply
+
+When you ping a device on the network with ```ping x.x.x.x```, you are sending that device an ICMP Echo Request Packet. Your device then receives an Echo Reply.
+![image](https://github.com/user-attachments/assets/d4d64dbf-e652-42fc-b543-570f81ce439c)
+
+
