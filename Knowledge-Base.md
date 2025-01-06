@@ -124,5 +124,6 @@ copy run start
 Run your `ping` commands on everything and see if they can all talk to eachother.
 
 Lastly, try `telnet x.x.x.x` on Switch-2 to Switch-1.
+![image](https://github.com/user-attachments/assets/02456533-27e3-40cc-8d6c-71281f1b9e97)
 
 
