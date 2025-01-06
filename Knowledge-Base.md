@@ -66,4 +66,63 @@ When you ping a device on the network with ```ping x.x.x.x```, you are sending t
 
 ![image](https://github.com/user-attachments/assets/d4d64dbf-e652-42fc-b543-570f81ce439c)
 
+# IOS CLI Basics (Lab)
+Instructions: 
+* Log in to all 3 switches and change the hostname.
+* Log in to switch-1 and shutdown the range of GigEth1/0-2
+* Configure 10.1.1.x/24 addresses to all 3 of the switches management interfaces (VLAN 1). 
+* Configure the default gateway to 10.1.1.10 on all switches.
+* Configure Telnet on Switch-1
+* Enable the password on Switch-1 and save the new running configuration to starting config.
+* Log in to Switch-2 and test the telnet connection to Switch-1.
+
+## Changing Hostname
+Pretty self-explanatory.  
+```
+en
+conf t
+hostname ______
+```
+
+## Shut Down Port Range
+Also pretty self-explanatory.   
+```
+en
+conf t
+interface range GigabitEthernet1/0-2
+shutdown
+end
+```
+
+## Configure Management IP Addresses (and default gateway)
+On all three switches, run these cool commands:   
+```
+en
+conf t
+interface vlan 1
+ip address 10.1.1.x 255.255.255.0
+exit
+ip default-gateway 10.1.1.10
+end
+```
+
+## Configure Telnet on Switch-1
+First things first, we must run the command to configure the line for virtual interfaces 0-4. This will allow us to configure all 5 virtual interfaces for remote access.  
+```
+en
+conf t
+line vty 0 4
+transport input telnet
+password cisco
+exit
+enable password cisco
+end
+copy run start
+```
+
+## Test Test Test!
+Run your `ping` commands on everything and see if they can all talk to eachother.
+
+Lastly, try `telnet x.x.x.x` on Switch-2 to Switch-1.
+
 
