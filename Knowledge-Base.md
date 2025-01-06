@@ -4,7 +4,7 @@ We will describe what all of these protocols do.
 ## FTP (File Transfer Protocol)
 FTP is used to transfer files between devices on a network
 It is a Layer 7 Protocol (application layer) and Uses TCP at Layer 4. It is also Built into a lot of web browsers.
-FTP uses two TCP connections. A control connection, and a data connection. 
+FTP uses two TCP connections. A control connection, and a data connection.  
 
 ### The Control Connection
 This is the TCP connection that is made when the FTP session is established.  
@@ -27,4 +27,22 @@ FTP
 TFTP
 * TFTP is a lot simpler than FTP and only allows files to be sent and received. 
 * TFTP allows only ASCII or binary file transfers.
-* TFTP also has no login or authentication mechanisms. 
+* TFTP also has no login or authentication mechanisms.
+
+## Telnet
+Telnet is TCP Based and uses port 23. It is used to access the CLI of remote devices over IP.  
+Telnet typically creates small packets. Data within those packets are sent in clear text. If somebody were to intercept those packets, they could read the clear-text information with no issue. 
+
+When Telnet is invoked, both sides of the connection are assumed to originate and terminate a Network Virtual Terminal (NVT). 
+Telnet will either send/receive data or negotiated options. 
+
+Every command typed is being sent to the server via telnet. In Wireshark, you can see the Three-Way handshake of the first three TCP Packets (SYN, SYN-ACK, ACK). The next packet is the TELNET Packet. 
+![image](https://github.com/user-attachments/assets/e0314b0f-9c2b-4cfc-b48e-560da0197a32)
+
+In the body of the packet, you can see the plaintext data being sent/received
+![image](https://github.com/user-attachments/assets/fa8e3645-9ad5-4525-a2af-ca58b21c275c)
+
+
+
+## SSH (Secure Shell)
+It's "Secure" because it encrypts all of the information.  
