@@ -120,6 +120,9 @@ end
 copy run start
 ```
 
+### Additional Notes on VTY
+VTY stands for Virtual Teletype, and it is solely used for inbound connections to the device. As a result, it is the virtual interface that is used to get CLI access to a Cisco Router/Switches.
+
 ## Test Test Test!
 Run your `ping` commands on everything and see if they can all talk to eachother.
 
