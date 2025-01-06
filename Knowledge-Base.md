@@ -140,4 +140,13 @@ Is there a missing cable? Is this user supposed to have a hardwired connection?
 Is the Wi-Fi Switch disabled? Maybe the NIC card is disabled?  
 Wrong Cable Type? Maybe it's Crossover and not Straight-Through, or vice versa.  
 Maybe the entire cable is broken!   
+
+## Layer 2
+Has the Ethernet Duplex been hard-coded? 
+When Ethernet was first developed, the rules of ethernet said that when one device is sending stuff over the cable, the other devices on the cable have to be quiet. If two half duplex devices talk at the same time, you will have a collision. Nowadays, most NIC Cards have Auto Negotiation. As soon as it detects connectivity, the signal will go back and forth and will automatically decide which duplex to talk in. If you talk directly to a device, both devices can talk to eachother at the same time with full duplex. If you have a duplex mismatch with one side running at half and one running at full, the full duplex will keep talking but the half duplex will only talk when the full duplex doesn't talk. 
+
+Is the host connected to the wrong SSID?
+
+
+
  
