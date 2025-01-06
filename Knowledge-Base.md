@@ -129,4 +129,14 @@ Run your `ping` commands on everything and see if they can all talk to eachother
 Lastly, try `telnet x.x.x.x` on Switch-2 to Switch-1.
 ![image](https://github.com/user-attachments/assets/02456533-27e3-40cc-8d6c-71281f1b9e97)
 
+# Common Problems at Layer 1 & Layer 2
+Where do we start our troubleshooting process? Is the problem reported by only a single person, or a group of people? If you have a whole bunch of people who are complaining about lack of network connectivity, or the inability to access a certain website, you know for a fact the issue is not every user's laptop/device. It could perhaps be the switch they're all connected to, or the default gateway they're all assigned. 
+
+If it is a single person, is it only affecting a single destination or application? Or is it affecting all network access by that person? 
+
+## Layer 1
+Is the Device On? (lol.)
+Is there a missing cable? Is this user supposed to have a hardwired connection? 
+Is the Wi-Fi Switch disabled? Maybe the NIC card is disabled?
+Wrong Cable Type? Maybe it's Crossover and not Straight-Through, or vice versa.
 
