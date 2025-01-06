@@ -45,4 +45,14 @@ In the body of the packet, you can see the plaintext data being sent/received
 
 
 ## SSH (Secure Shell)
+Uses TCP Port 22.  
 It's "Secure" because it encrypts all of the information.  
+It also authenticated using passwords or SSH keys. 
+SSH Requires IOS images that support IPSec DES (SSH version 1) or 3DES (SSH version 2).
+
+Just like with Telnet, we have our TCP SYN, SYN-ACK, ACK requests followed by the SSHv2 Protocol being established
+![image](https://github.com/user-attachments/assets/a4369d9d-0008-4a94-8f8f-c22e662bea8a)
+
+When actually looking at the body of the packet, you can see it is in fact encrypted with AES-256 with a Hash-based Message Authentication Code (HMAC) of HMAC-SHA1.
+![image](https://github.com/user-attachments/assets/4ca97de1-5db4-4a65-afde-027d6d4ea147)
+
