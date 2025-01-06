@@ -135,8 +135,9 @@ Where do we start our troubleshooting process? Is the problem reported by only a
 If it is a single person, is it only affecting a single destination or application? Or is it affecting all network access by that person? 
 
 ## Layer 1
-Is the Device On? (lol.)
-Is there a missing cable? Is this user supposed to have a hardwired connection? 
-Is the Wi-Fi Switch disabled? Maybe the NIC card is disabled?
-Wrong Cable Type? Maybe it's Crossover and not Straight-Through, or vice versa.
-
+Is the Device On? (lol.)  
+Is there a missing cable? Is this user supposed to have a hardwired connection?   
+Is the Wi-Fi Switch disabled? Maybe the NIC card is disabled?  
+Wrong Cable Type? Maybe it's Crossover and not Straight-Through, or vice versa.  
+Maybe the entire cable is broken!   
+ 
