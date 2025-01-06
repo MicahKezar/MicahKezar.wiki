@@ -63,6 +63,7 @@ ICMP stands for (Internet Control Messaging Protocol). It uses two message types
 * Echo Reply
 
 When you ping a device on the network with ```ping x.x.x.x```, you are sending that device an ICMP Echo Request Packet. Your device then receives an Echo Reply.
+
 ![image](https://github.com/user-attachments/assets/d4d64dbf-e652-42fc-b543-570f81ce439c)
 
 
