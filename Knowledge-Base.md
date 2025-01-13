@@ -152,7 +152,17 @@ Is the host connected to the wrong SSID?
 Is the switchport interface "Administratively down", or in an "err-disabled" state? There's about 15-20 things that can cause an err-disabled issue. Whatever caused this isn't on the physical layer, but it directly impacts the physical layer. If you want to see what caused it, you can run 
 ```show logging | i err-disable```
 
+Fiber-Optics could be incorrectly cabled. There's a chance you plugged into the wrong port of a fiber-optic patch panel.
 
+Mismatched Ethernet Speed can be an issue. If one side is 10Mb/s and the other side is 100Mb/s, they're talking at completely different rates. 
 
+PPP Authentication over Ethernet (PPPoE) uses an ethernet frame to encapsulate PPP frames. The issue is if that authentication doesn't work, your PPPoE Authentication will fail.  
 
+Router-On-A-Stick is when you connect a switch with a router with a single cable. When trunking from a switch to a router, sub-interfaces are used. Each VLAN carried on the trunk must have an associated sub-interface. A missing sub-interface will lead to a Layer 2 issue. 
+
+On a Switch, if you do ```show interface trunk```, it will show you ports that have VLAN trunking. 
+
+On a Router, if you do ```show run```, the interface receiving the vlans need to have the sub-interfaces. For example, FastEthernet0/1 having the sub-interface FastEthernet0/1.1
+
+dot1Q 1, dot1Q 2, etc, are all of the supported vlans.
  
