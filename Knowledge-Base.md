@@ -166,3 +166,24 @@ On a Router, if you do ```show run```, the interface receiving the vlans need to
 
 dot1Q 1, dot1Q 2, etc, are all of the supported vlans.
  
+# OSI Model
+The OSI model has seven layers. 
+
+## Layer 7: Application Layer
+Interacts with the user applications (Firefox, Outlook, etc),  
+Provides initial network connection for user applications,  
+Manages the application connections between hosts.
+
+One example of a protocol on the application layer is HTTP/HTTPS.
+
+## Layer 6: Presentation Layer
+This layer performs encryption within an application and ensures data is presented correctly to the application used. 
+
+## Layer 5: Session Layer
+Helps establish session with reserved port numbers. Session identifier is assigned. Tracks connections between hosts and remote computers/servers. Imagine you having multiple tabs open in Chrome with different sessions of websites.
+
+Well known ports are HTTP(80), HTTPS(443), DNS(53), FTP(20,21), Telnet(23), etc.
+* Layer 4: Transport Layer
+* Layer 3: Network Layer
+* Layer 2: Data Link Layer
+* Layer 1: Physical Layer
