@@ -183,7 +183,23 @@ This layer performs encryption within an application and ensures data is present
 Helps establish session with reserved port numbers. Session identifier is assigned. Tracks connections between hosts and remote computers/servers. Imagine you having multiple tabs open in Chrome with different sessions of websites.
 
 Well known ports are HTTP(80), HTTPS(443), DNS(53), FTP(20,21), Telnet(23), etc.
+
 * Layer 4: Transport Layer
+This laptop is responsible for multiplexing and de-multiplexing, sequencing and reassembling, windowing, buffering, congestion avoidance, etc. 
+
+The two most common ports are TCP and UDP. 
+
+TCP is: 
+* Connection oriented
+* Reliable
+* Protocol number 6.
+
+UDP is:
+* Connectionless
+* Unreliable 
+* Protocol number 17.
+
 * Layer 3: Network Layer
+
 * Layer 2: Data Link Layer
 * Layer 1: Physical Layer
