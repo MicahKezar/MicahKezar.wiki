@@ -4,4 +4,4 @@ This is a comprehensive and organized space where I will be storing all of my no
 <h1>📜 Certification Notes:</h1>
 
 ## [INE Security - eJPT Certification Notes](https://github.com/MicahKezar/MicahKezar/wiki/INE-Security-eJPT-Certification-Notes)
-## [[INE Security - CCNA Certification Notes]]
+## [CCNA Certification Notes](https://github.com/MicahKezar/MicahKezar/wiki/CCNA-Certification-Notes)
