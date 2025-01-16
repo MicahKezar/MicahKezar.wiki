@@ -234,3 +234,6 @@ Protocols that define electrical or light signals for the transmission of data. 
 The final, structured data unit created by an OSI layer. 
 
 PDU's created at one layer are meant to be read by the same layer on the receiving device. 
+
+Encapsulation: As each layer receives a PDU from the layer above it, headers are added.
+Decapsulation: As each layer receives a PDU from the layer below it, headers are inspected and then removed. 
