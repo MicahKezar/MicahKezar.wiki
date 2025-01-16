@@ -184,22 +184,53 @@ Helps establish session with reserved port numbers. Session identifier is assign
 
 Well known ports are HTTP(80), HTTPS(443), DNS(53), FTP(20,21), Telnet(23), etc.
 
-* Layer 4: Transport Layer
+## Layer 4: Transport Layer
 This laptop is responsible for multiplexing and de-multiplexing, sequencing and reassembling, windowing, buffering, congestion avoidance, etc. 
 
 The two most common ports are TCP and UDP. 
 
-TCP is: 
+### TCP is: 
 * Connection oriented
 * Reliable
 * Protocol number 6.
 
-UDP is:
+### UDP is:
 * Connectionless
 * Unreliable 
 * Protocol number 17.
 
-* Layer 3: Network Layer
+### How do protocol numbers work? 
+There's a field in Layer 3 that wants to know what's next. Is it TCP, UDP, something else, etc. It's called the protocol field. So in the layer 3 bits, if the field has a #6 in it, the bits that follow were put in by TCP. If the bits are #17, the bits were put in by UDP. 
 
-* Layer 2: Data Link Layer
-* Layer 1: Physical Layer
+## Layer 3: Network Layer
+The networking layer is responsible for identifying unique separate networks (or broadcast domains). 
+
+It also hosts the Internet Protocol (IP). You give a network a unique network IP. It is also responsible for providing mechanisms for fragmentation and reassembly of data, if necessary. 
+
+Protocols that provide Layer-Management such as:
+* Network domain / ID discovery
+* Network path determination
+* Network status updates
+
+## Layer 2: Data Link Layer
+Provides node-to-node data transfer. It's a link between two directly connected nodes. 
+
+It defines the protocol to establish and terminate a connection between two physically connected devices, it defines the protocol for flow control between physically connected devices, and it detects and possibly corrects errors that may occur in the physical layer. 
+
+IEEE has the 802 committee, and they have two sub-layers of the Data Link Layer. The Media Access Control (MAC) sub-layer, and the Logical Link Control (LLC) sub-layer. 
+
+### The Mac Sublayer
+* Defines addressing structure
+* Protocols for accessing the link
+* Rules about data transfer
+
+### The LLC Sublayer
+* Responsible for identifying and encapsulating network layer protocols
+
+## Layer 1: Physical Layer
+Protocols that define electrical or light signals for the transmission of data. Also responsible for cable specifications, and the physical shape and format of NIC connectors. It's also responsible for power regulations and usage. 
+
+## Protocol Data Unit (PDU)
+The final, structured data unit created by an OSI layer. 
+
+PDU's created at one layer are meant to be read by the same layer on the receiving device. 
