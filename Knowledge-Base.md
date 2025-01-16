@@ -253,3 +253,5 @@ In layer 4, Most likely it will be given a TCP header. But it can also be a UDP 
 In layer 3, it's given either an IPv4 or IPv6 address, and that string of bits is called a **Packet**. It moves down to the Data-Link layer.  
 
 In layer 2, if it's ethernet, it's given an ethernet header. There's other types, like a PPP header, Frame Relay Header, etc. This whole line of bits is called a **Frame**. Unless it's ATM, then it's called a **Cell**. 
+
+![image](https://github.com/user-attachments/assets/d50a0eaa-0c4b-4acc-9631-56bbe7fa8ee6)
