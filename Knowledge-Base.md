@@ -237,3 +237,4 @@ PDU's created at one layer are meant to be read by the same layer on the receivi
 
 Encapsulation: As each layer receives a PDU from the layer above it, headers are added.
 Decapsulation: As each layer receives a PDU from the layer below it, headers are inspected and then removed. 
+![image](https://github.com/user-attachments/assets/1e610345-950e-4f20-93ec-975e9478fc2f)
