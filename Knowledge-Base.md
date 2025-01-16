@@ -242,7 +242,14 @@ Decapsulation: As each layer receives a PDU from the layer below it, headers are
 # Explaining Data Flows Using the OSI & TCP/IP Models
 The PDU keeps getting moved down the layers, and each layer adds its own header to it. 
 
-User data at the application layer (from lets say an HTTPS website) then moves to the presentation layer. The presentation layer adds its header for encryption, and that PDU is used between the host and client for encryption and decryption.   
-The PDU gets moved down to the session layer, and the session layer adds its own header. It has to determine how many HTTPS sessions are being used, etc.   It then moves down to Layer 4. Most likely it will be given a TCP header. But it can also be a UDP or another. If the PDU at the transport layer is TCP, it would be called a **Segment**. If it's UDP, the transport layer PDU would be called a **Datagram**.  
+In layer 7, User data at the application layer (from lets say an HTTPS website) then moves to the presentation layer. 
+
+In layer 6, The presentation layer adds its header for encryption, and that PDU is used between the host and client for encryption and decryption. The PDU gets moved down to the session layer.
+
+In layer 5, the session layer adds its own header. It has to determine how many HTTPS sessions are being used, etc. It then moves down to Layer 4. 
+
+In layer 4, Most likely it will be given a TCP header. But it can also be a UDP or another. If the PDU at the transport layer is TCP, it would be called a **Segment**. If it's UDP, the transport layer PDU would be called a **Datagram**.
+
 In layer 3, it's given either an IPv4 or IPv6 address, and that string of bits is called a **Packet**. It moves down to the Data-Link layer.  
+
 In layer 2, if it's ethernet, it's given an ethernet header. There's other types, like a PPP header, Frame Relay Header, etc. This whole line of bits is called a **Frame**. Unless it's ATM, then it's called a **Cell**. 
