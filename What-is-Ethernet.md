@@ -18,5 +18,6 @@ The MA stands for Multiple Access. It can transmit multiple frames one after the
 
 CD is Collision Detect. Only one person can transmit on the cable at a time. With Aloha, it would then listen back for an ACK. If it gets an ACK, the transmission made it. Robert Metcalf didn't like that, so he made it so when the signals are being sent, it can still listen. It shouldn't hear anything back. If I do, that means there's a collision. 
 
-# Autonegotiation
+# Auto-Negotiation
+Before Auto-Negotiation existed, as soon as you plugged in an ethernet cable, the NIC card would start sending out a little pulse / heartbeat every 16ms. This was an NLP (Normal Length Pulse). When FastEthernet came out, they started sending out 16 pulses every 16ms. This was a Fast Length Pulse Burst. Then 802.3u made use of the FLPB and gave it a greater use than just a heartbeat. So now every bit in that pulse will indicate what the supported speeds and capabilities are, if there's any faults, etc. This auto negotiation message was based off of the 16-bit pulse. 
 
