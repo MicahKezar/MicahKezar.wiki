@@ -40,3 +40,8 @@ Remaining 24 bits are considered vendor assigned.
 * 0x86DD = IPv6
 
 There are [many other](https://cavebear.com/archive/cavebear/Ethernet/type.html) type values.
+
+## Ethernet FCS
+FCS = Frame Check Sequence
+Used for Error Detection.
+CRC performed on entire frame and results placed in FCS field. 
