@@ -34,3 +34,9 @@ Ethernet Hubs and Repeaters were made to strengthen and refresh a signal and sen
 First 24-bits are considered the MAC OUI.
 Remaining 24 bits are considered vendor assigned.
 
+## Common Ethertypes
+* 0x800 = IPv4
+* 0x806 = ARP
+* 0x86DD = IPv6
+
+There are [many other](https://cavebear.com/archive/cavebear/Ethernet/type.html) type values.
