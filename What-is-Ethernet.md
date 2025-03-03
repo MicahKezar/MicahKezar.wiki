@@ -24,5 +24,13 @@ Before Auto-Negotiation existed, as soon as you plugged in an ethernet cable, th
 # Ethernet Frame Structure
 The preamble is 7 bytes (10101010). The receiving device will know when to scan the wire to pick up the 1's and 0's. After that, we have the SD (start of frame delimiter) frame (10101011). 
 
-The 5-4-3 rule: When I put a bit on the wire (1 or 0), how far do I want it to go? The rules state has to be a certain level at a certain time to be read as a 1 or a 0. If you put electrical energy on a wire, the longer it has to travel, it gets attenuated. If you put a nice solid wave on the wire, that wave gets distorted the further and further it goes. You don't have to use a whole lot of energy to but a signal on that wire. If point A and B are really far apart, and you know that energy is going to dissipate, the source energy has to be really strong. Ethernet Hubs and Repeaters were made to strengthen and refresh a signal and send it back on another cable. The repeater is listening just like your NIC. The first few bits (the preamble) are ignored, so those first bits have been dropped off. With more repeaters, your preamble might not be long enough. It might miss the frame entirely. The 5-4-3 rule states you can only have a maximum of 5 segments, they can be connected by no more than 4 repeaters or hubs, and 3 of those segments can have hosts. 
+## The 5-4-3 Rule
+When I put a bit on the wire (1 or 0), how far do I want it to go? The rules state has to be a certain level at a certain time to be read as a 1 or a 0. If you put electrical energy on a wire, the longer it has to travel, it gets attenuated. If you put a nice solid wave on the wire, that wave gets distorted the further and further it goes. You don't have to use a whole lot of energy to but a signal on that wire. If point A and B are really far apart, and you know that energy is going to dissipate, the source energy has to be really strong. 
+
+Ethernet Hubs and Repeaters were made to strengthen and refresh a signal and send it back on another cable. The repeater is listening just like your NIC. The first few bits (the preamble) are ignored, so those first bits have been dropped off. With more repeaters, your preamble might not be long enough. It might miss the frame entirely. The 5-4-3 rule states you can only have a maximum of 5 segments, they can be connected by no more than 4 repeaters or hubs, and 3 of those segments can have hosts. 
+
+## Media Access Control Address (MAC Address)
+48-bit addressing system. AA:AA:AA:AA:AA:AA
+First 24-bits are considered the MAC OUI.
+Remaining 24 bits are considered vendor assigned.
 
