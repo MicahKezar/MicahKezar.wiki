@@ -11,3 +11,10 @@ It would transmit and wait for acknowledgement, and then it would retransmit if 
 
 The main problem with Aloha is that any device can transmit whenever it wants. It would only know if it was successful if it got an acknowledgement. If it didn't, it would try again. Dr Robert Metcalfe wanted to figure out a way to have devices talk when other devices weren't talking, and to have devices not talk all the time to allow other devices to talk. 
 
+## CSMA / CD
+The CS part stands for Carrier Sense. The carrier is the electrical signal going across the wire. The fluctuations and change of electrical voltage. When an ethernet adapter is performing Carrier Sense, it's in receive mode to listen and see if anyone is talking. 
+
+The MA stands for Multiple Access. It can transmit multiple frames one after the other. 
+
+CD is Collision Detect. Only one person can transmit on the cable at a time. With Aloha, it would then listen back for an ACK. If it gets an ACK, the transmission made it. Robert Metcalf didn't like that, so he made it so when the signals are being sent, it can still listen. It shouldn't hear anything back. If I do, that means there's a collision. 
+
