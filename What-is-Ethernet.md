@@ -18,3 +18,5 @@ The MA stands for Multiple Access. It can transmit multiple frames one after the
 
 CD is Collision Detect. Only one person can transmit on the cable at a time. With Aloha, it would then listen back for an ACK. If it gets an ACK, the transmission made it. Robert Metcalf didn't like that, so he made it so when the signals are being sent, it can still listen. It shouldn't hear anything back. If I do, that means there's a collision. 
 
+# Autonegotiation
+
