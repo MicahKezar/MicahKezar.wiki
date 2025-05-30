@@ -32,7 +32,7 @@
 <details>
 <summary><h2><a href="#">Section 4: Establishing IPv4/IPv6 Connectivity</a></h2></summary>
 
-### [[WIP]]
+### [Introduction to EIGRP](Introduction-to-EIGRP)
 
 </details>
 
