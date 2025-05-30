@@ -12,3 +12,11 @@ RIPv2 only uses hop count. How many hops between routers does it take to get to 
 OSPF calculates the fastest bandwidth and calls it "cost." The faster the bandwidth, the lower the cost.  
 
 EIGRP uses several different variables and combines it into one. It's called distance. It also supports manual and automatic summarization and MD5 authentication.  
+
+# EIGRP :: Packet Types
+Remember this for the test:
+**Most packets sent to the multicast address 224.0.0.10**  
+
+EIGRP has packets called "Hello Packets". They're used to build new neighbor relationships, and to maintain them. You're not going to send any routes until hello packets are exchanged. Between those packets, there are some parameters that need to match before you can begin sharing routes. You will continue to periodically send hello packets between routers to ensure the connections are still alive. 
+
+Update packets carry routing updates. This can be new routes, changed routes, or routes that have gone down. Initially this is Unicast. From that point on, any new things are being sent via multicast (224.0.0.10).
