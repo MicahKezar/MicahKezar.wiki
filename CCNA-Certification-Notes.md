@@ -23,7 +23,7 @@
 <details>
 <summary><h2><a href="#">Section 3: Wireless Network Access Technologies</a></h2></summary>
 
-### [[WIP]]
+### [The Rapid PVST+ Spanning-Tree Protocol]
 
 </details>
 
