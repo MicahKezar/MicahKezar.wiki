@@ -1,1 +1,1 @@
-[[Course Objectives]](Course-Objectives)
+[Course Objectives](Course-Objectives)
