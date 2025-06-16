@@ -27,3 +27,5 @@ The bridge ID Contains:
   - range 0 to 61440 in increments of 4096.
 * System ID Extension take the 16-bit priority and add a system ID extension of:
   - 0-4095
+
+Your Bridge ID and System ID are a combined value. The System ID is typically your VLAN number. Since it's taking up the first 4095 bits, your Bridge Priority is forced to go in increments of 4096. 
