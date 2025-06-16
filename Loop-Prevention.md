@@ -24,4 +24,4 @@ When a switch detects one or more of its interfaces have come up, the switch wil
 
 The bridge ID Contains:
 * Bridge Priority (Default: 32768)
-  - 0---61440 in increments of 4096.
+  - 0-61440 in increments of 4096.
