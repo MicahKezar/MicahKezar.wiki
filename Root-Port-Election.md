@@ -14,3 +14,6 @@ The Cost is based on inverse bandwidth. Higher bandwidth, lower cost. Not linear
 If there is a tie in cost, the bridge will go back to the two BPDU's and compare the lowest upstream Bridge ID. The one with the lowest Bridge ID wins. 
 
 If there's a tie in cost and Bridge ID, and both uplinks are going to the same switch, there is one more component to the BPDU for a tiebreaker. The Port ID. The default Port ID is 128. 
+
+![image](https://github.com/user-attachments/assets/f62bda52-0513-48fb-b9c3-2b946a07ccdd)
+![image](https://github.com/user-attachments/assets/f62bda52-0513-48fb-b9c3-2b946a07ccdd)
