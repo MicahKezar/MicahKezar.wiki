@@ -27,5 +27,54 @@ The bridge ID Contains:
   - range 0 to 61440 in increments of 4096.
 * System ID Extension take the 16-bit priority and add a system ID extension of:
   - 0-4095
+* MAC Address
 
-Your Bridge ID and System ID are a combined value. The System ID is typically your VLAN number. Since it's taking up the first 4095 bits, your Bridge Priority is forced to go in increments of 4096. 
+Your Bridge ID and System ID are a combined value. The System ID is typically your VLAN number. Since it's taking up the first 4095 bits, your Bridge Priority is forced to go in increments of 4096. The only thing you can change/influence is the Bridge Priority. The System ID Extension cannot be manually changed, nor can your MAC Address. 
+
+All of those values will be combined into your Bridge ID. 
+
+## The Bridge Protocol Data Unit
+
+BPDU = Bridge Protocol Data Unit 
+Required to determine and maintain STP topology. 
+
+![image](https://github.com/user-attachments/assets/ab1152f4-7fae-41e7-8600-2cc244ab79d6)
+
+Protocol Identifier = 0 (indicating spanning tree)  
+Protocol Version: 2 (Rapid Spanning Tree)  
+Message Type: 00 (Config BPDU to figure out the root bridge)  
+Flags:  
+Root ID: Bridge ID of the Root Switch
+Bridge ID: Sending Bridge ID (The current switch Bridge ID being sent out. Root ID and Bridge ID will be the same if the current switch is root)
+
+RSTP needs special port roles and port states. 
+
+## Port Roles
+A port role indicated "what's my job or responsibility in regard to STP? Do I send you a BPDU? Do I receive a BPDU and forward it?" That's what a port role does. 
+
+### Designated Port: 
+* A port that is the closest port to root bridge. The root bridge's interfaces will always be designated ports. They deliver BPDUs. 
+* Port State: Forwarding. You are allowed to transmit and receive data on these interfaces. 
+
+### Root Port:
+* A port that only receives BPDU's. The other side of a root port is ALWAYS a designated port. Then to send this newly received BPDU, the next interface will then have to be a Designated Port. Dp (in+out), Rp (only input). 
+* Port State: Forwarding. 
+
+### Edge Port: 
+* A port that is connected to a host device. By default, a switch doesn't know when an interface comes up if it's connected to another switch, router, or host. On this port, you need to add additional configuration to tell RSTP that this port is an edge port. An Edge port is ALSO a Designated Port. 
+* Port State: Forwarding.
+
+### Alternate Port:
+* A port that 
+* Port State: Discarding
+
+### Backup Port:
+* A port that
+* Port State: Discarding
+
+## Port States
+If user data comes in, what am I going to do with that information?
+
+
+
+
