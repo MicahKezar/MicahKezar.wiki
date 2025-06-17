@@ -27,3 +27,5 @@ Let's say you have 3 switches in a triangle layout. You need to enable spanning 
 Now, the summary should say "in rapid-pvst mode".
 
 When you run ```show spanning-tree vlan 1```, the Root ID will show the Root Bridge priority, and Bridge ID is what your priority is. You can also compare the MAC addresses. If you're root, the command will say "This bridge is the root". You can also do ```show spanning-tree root```. The output will show you the root per VLAN. If the root cost is 0, you are the root for that particular vlan. 
+
+
