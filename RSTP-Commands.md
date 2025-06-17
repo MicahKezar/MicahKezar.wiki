@@ -12,7 +12,7 @@ If you're trunking to something and it's not capable of reflecting BPDU broadcas
 ```(config)# spanning-tree vlan <vlan-id> root primary```  
 If you did this on a switch that's already root, it would knock the bridge priority down from 32768 to 24576. If you did this on a switch that is not root, it will lower the bridge ID just enough to beat the root bridge. They are increments of 4096. If the root bridge has a priority of 4096, it will decide based off of the lowest MAC address. So if you did ```spanning-tree vlan 2 root primary``` on a switch with a lower MAC address value, you will become the root bridge. This will not work if your MAC address is higher. You will have to use the second command. 
 or  
-``(config)# spanning-tree vlan <vlan-id> priority <value>```
+```(config)# spanning-tree vlan <vlan-id> priority <value>```
 If you set your priority value to 0, you can "beat" the root bridge with a priority of 4096. 
 
 ## Verify RSTP Root Bridge
